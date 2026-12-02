@@ -6,7 +6,7 @@ Notable changes to Aureum. The format follows
 
 ## [Unreleased]
 
-## [0.5.0] - YYYY-MM-DD
+## [0.5.0] - 2026-12-02
 
 First public release.
 
