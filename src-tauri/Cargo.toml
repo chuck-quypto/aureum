@@ -1,0 +1,33 @@
+[package]
+name = "aureum-desktop"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[build-dependencies]
+tauri-build = { version = "=2.7.4", features = [] }
+
+[dependencies]
+aureum-core = { path = "../crates/aureum-core" }
+aureum-vault = { path = "../crates/aureum-vault" }
+zeroize = "=1.9.1"
+serde.workspace = true
+serde_json.workspace = true
+getrandom = "=0.4.3"
+ureq = { version = "=3.5.0", default-features = false, features = ["rustls"] }
+tauri = { version = "=2.12.5", features = [] }
+tokio = { version = "=1.54.1", features = ["rt"] }
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "=0.61.2", features = ["Win32_Foundation", "Win32_UI_Shell", "Win32_UI_WindowsAndMessaging", "Win32_System_RemoteDesktop"] }
+
+[target.'cfg(target_os = "macos")'.dependencies]
+block2 = "=0.6.2"
+objc2 = "=0.6.5"
+objc2-app-kit = { version = "=0.3.2", default-features = false, features = ["NSWorkspace"] }
+objc2-foundation = { version = "=0.3.2", default-features = false, features = ["NSNotification", "NSDistributedNotificationCenter", "NSString", "NSOperation", "block2"] }
+
+[dev-dependencies]
+tempfile = "=3.27.0"
+tauri = { version = "=2.12.5", features = ["test"] }

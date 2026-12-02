@@ -1,0 +1,21 @@
+{
+  "tax_year": 2026,
+  "rule_version": "us-federal-2026-v1",
+  "filing_status": "single",
+  "residency": "us_resident",
+  "deduction": "standard",
+  "full_year_facts": true,
+  "unsupported_effects": [],
+  "taxpayers": [{"person_id":"owner","age_65_or_older":false,"blind":false,"senior_ssn_eligible":false}],
+  "ordinary_income": "50000.00",
+  "qualified_dividends": "10000.00",
+  "short_term_gain_loss": "0.00",
+  "long_term_gain_loss": "5000.00",
+  "short_term_loss_carryin": "0.00",
+  "long_term_loss_carryin": "0.00",
+  "social_security_benefits": "12000.00",
+  "tax_exempt_interest": "1000.00",
+  "adjustments": "0.00",
+  "medicare_wages": "0.00",
+  "qualified_cash_charity": "0.00"
+}

@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "start": "2026-10-01",
+  "end": "2026-10-31",
+  "account_ids": ["fund"],
+  "note": "Synthetic aggregate market values including all selected securities and cash. MWR uses retained investor flows at calendar-day end and Actual/365 Fixed annualization. No immediate flow-time valuation is supplied or inferred.",
+  "opening": {"source": "Synthetic opening market value", "amount": "1000.00"},
+  "closing": {"source": "Synthetic terminal market value", "amount": "1321.10"}
+}

@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "start": "2026-10-01",
+  "end": "2026-10-31",
+  "account_ids": ["fund"],
+  "note": "Synthetic aggregate portfolio valuations including all securities and cash. Opening is before all first-day activity; closing is after all last-day activity. Flow values are immediately before/after the identified transfer at the same instant. These are supplied example valuations, not inferred holdings prices.",
+  "opening": {"source": "Synthetic opening valuation", "amount": "1000.00"},
+  "closing": {"source": "Synthetic closing valuation", "amount": "1321.10"},
+  "flows": [
+    {"receipt_id": "1", "event_id": "transfer-1", "before": {"source": "Synthetic immediately before contribution", "amount": "1100.00"}, "after": {"source": "Synthetic immediately after contribution", "amount": "1201.00"}}
+  ]
+}

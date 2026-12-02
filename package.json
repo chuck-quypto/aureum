@@ -1,0 +1,35 @@
+{
+  "name": "aureum",
+  "version": "0.5.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.15.0 <25"
+  },
+  "scripts": {
+    "dev": "vite frontend --host 127.0.0.1 --port 1420 --strictPort",
+    "build": "tsc --noEmit && vite build frontend",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test frontend/tests/*.test.ts && vitest run --pool=threads --dir frontend/tests editor-validation.test.tsx navigation.test.tsx cockpit.test.tsx starter.test.tsx",
+    "tauri": "tauri"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "2.12.4",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-is": "19.3.1",
+    "recharts": "3.10.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "4.3.3",
+    "@tauri-apps/cli": "2.12.4",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.1.2",
+    "jsdom": "30.1.2",
+    "tailwindcss": "4.3.3",
+    "typescript": "7.0.2",
+    "vite": "8.3.5",
+    "vitest": "5.0.5"
+  }
+}

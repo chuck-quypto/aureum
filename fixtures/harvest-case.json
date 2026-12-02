@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "name": "Synthetic full-lot harvesting what-if",
+  "sale_date": "2026-06-16",
+  "account_id": "taxable",
+  "owner_id": "adult",
+  "lot_id": "stock-opening",
+  "quantity": "400",
+  "gross_proceeds": "4000.00",
+  "fees": "10.00",
+  "taxable_investment_account": true,
+  "ordinary_purchase_lot": true,
+  "tax_basis_reviewed": true,
+  "tax_basis_evidence": "synthetic reviewed adjusted basis; no prior adjustments or special holding period",
+  "tax_facts_exclude_hypothetical_sale": true,
+  "replacement": {
+    "kind": "cash",
+    "security_id": null,
+    "not_substantially_identical": null,
+    "evidence": "Synthetic proceeds retained as cash; no trade executes"
+  },
+  "coverage": {
+    "source_id": "synthetic-household-review",
+    "evidence": "Fictional complete household acquisition review including taxable/IRA/Roth/spouse/controlled entities, options and automatic reinvestments",
+    "start": "2026-05-17",
+    "end": "2026-07-16",
+    "reviewed_on": "2026-07-17",
+    "account_ids": [
+      "taxable",
+      "ira",
+      "roth",
+      "spouse-taxable"
+    ],
+    "all_taxable_accounts": true,
+    "all_retirement_accounts": true,
+    "spouse_and_controlled_entities": true,
+    "automatic_reinvestments_and_options": true,
+    "substantially_identical_review_complete": true,
+    "acquisitions": []
+  },
+  "people": [
+    {
+      "id": "adult",
+      "name": "Synthetic adult",
+      "age_months": 720
+    }
+  ],
+  "annual_federal": {
+    "tax_year": 2026,
+    "rule_version": "us-federal-2026-v1",
+    "filing_status": "single",
+    "residency": "us_resident",
+    "deduction": "standard",
+    "full_year_facts": true,
+    "unsupported_effects": [],
+    "taxpayers": [
+      {
+        "person_id": "adult",
+        "age_65_or_older": false,
+        "blind": false,
+        "senior_ssn_eligible": false
+      }
+    ],
+    "ordinary_income": "50000.00",
+    "qualified_dividends": "0.00",
+    "short_term_gain_loss": "1000.00",
+    "long_term_gain_loss": "2000.00",
+    "short_term_loss_carryin": "0.00",
+    "long_term_loss_carryin": "0.00",
+    "social_security_benefits": "0.00",
+    "tax_exempt_interest": "0.00",
+    "adjustments": "0.00",
+    "medicare_wages": "0.00",
+    "qualified_cash_charity": "0.00"
+  },
+  "unsupported_effects": []
+}

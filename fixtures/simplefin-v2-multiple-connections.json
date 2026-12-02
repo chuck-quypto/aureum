@@ -1,0 +1,26 @@
+{
+  "connections": [
+    {"conn_id": "bank-a", "org_name": "Bank A"},
+    {"conn_id": "bank-b", "org_name": "Bank B"}
+  ],
+  "errlist": [
+    {"conn_id": "bank-a", "account_id": "shared", "msg": "Incomplete history"}
+  ],
+  "accounts": [
+    {
+      "conn_id": "bank-a", "id": "shared", "name": "A Checking",
+      "balance": "100.00", "balance-date": 1767225600,
+      "transactions": [{"id": "same-txn", "posted": 1767225600, "amount": "-5.00"}]
+    },
+    {
+      "conn_id": "bank-b", "id": "shared", "name": "B Checking",
+      "balance": "200.00", "balance-date": 1767225600,
+      "transactions": [{"id": "same-txn", "posted": 1767225600, "amount": "-7.00"}]
+    },
+    {
+      "conn_id": "bank-a", "id": "savings", "name": "Savings",
+      "balance": "300.00", "balance-date": 1767225600,
+      "transactions": [{"id": "existing-txn", "posted": 1767225600, "amount": "15.00"}]
+    }
+  ]
+}

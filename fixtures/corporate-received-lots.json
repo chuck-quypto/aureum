@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "source_namespace": "synthetic-lots",
+  "batch_id": "receiving-lots-1",
+  "source_account_id": "receiving",
+  "start": "2026-10-01",
+  "end": "2026-10-31",
+  "currency": "USD",
+  "acquisitions_complete": true,
+  "prior_disposals_complete": true,
+  "transfer_basis_complete": true,
+  "limitations": "Synthetic explicitly matched receiving lot. Import the identified corporate transfer to reserve this lot until its arrival date. No broker or tax certification.",
+  "lots": [
+    {"id":"received-a","security_id":"synthetic:fund-a","acquired":"2026-09-01","quantity":"0.6","basis":"3.00","basis_origin":"source","native_text":"Explicit identified incoming holding, not a new acquisition","acquisition_event":null}
+  ],
+  "source_allocations": []
+}

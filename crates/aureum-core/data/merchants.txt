@@ -1,0 +1,2246 @@
+# Aureum's bundled merchant list.
+#
+# A "## Category path" line starts a section; each line after it is one
+# merchant: its display name, then any other spellings banks use, separated
+# by "|". Matching ignores case and punctuation ("McDonald's" matches
+# "MCDONALDS F1234"). A one-word name matches only at the start of the
+# cleaned bank text, so "Target" never matches "ZELLE TO JOHN TARGET".
+# When the owner's category tree has no such child, the parent is used.
+
+## Food / Groceries
+Ellwood Thompson's|ellwood thompsons
+Whole Foods|wholefds|whole foods market|wfm
+Trader Joe's|trader joes|trader joe s
+Harris Teeter
+Kroger
+Safeway
+Giant Food|giant food store|giant foods
+Giant Eagle
+Martin's Food|martins food|giant martins
+Food Lion
+Wegmans
+Publix|publix super market
+Aldi
+Lidl
+Sprouts Farmers Market|sprouts farmers|sprouts
+The Fresh Market|fresh market
+Costco|costco whse|costco wholesale|costco com|www costco com
+Sam's Club|sams club|samsclub|sams club com
+BJ's Wholesale|bjs wholesale|bjs whls|bj s wholesale|bjs club
+Instacart|instacart com
+Shipt
+H-E-B|heb|h e b
+Albertsons
+Vons
+Pavilions
+Jewel-Osco|jewel osco
+Acme Markets|acme markets|acme mkt
+Shaw's|shaws
+Star Market
+Stop & Shop|stop and shop|stop shop
+Hannaford
+Price Chopper
+Market 32
+ShopRite|shoprite|shop rite
+Weis Markets|weis markets|weis
+Food City
+Ingles|ingles markets
+Winn-Dixie|winn dixie
+Bi-Lo|bilo|bi lo
+Piggly Wiggly
+Hy-Vee|hy vee|hyvee
+Meijer
+Fred Meyer
+Ralphs
+King Soopers
+Smith's Food|smiths food
+Fry's Food|frys food
+QFC
+Dillons
+Baker's Supermarket|bakers supermarket
+Harris Teeter Express
+Ukrop's|ukrops
+Food 4 Less|food 4 less|food4less
+Save Mart|savemart
+Lucky Supermarkets|lucky supermarket
+WinCo Foods|winco
+Stater Bros|stater bros|stater brothers
+Grocery Outlet
+Smart & Final|smart final|smart and final
+Raley's|raleys
+Schnucks
+Dierbergs
+Festival Foods
+Woodman's|woodmans
+Mariano's|marianos
+Pick 'n Save|pick n save
+Cub Foods|cub foods
+Lunds & Byerlys|lunds byerlys|lunds and byerlys
+Market Basket|market basket
+Big Y
+Tops Markets|tops markets|tops friendly
+Save-A-Lot|save a lot|savealot
+Food Bazaar
+Key Food
+C-Town|c town supermarket
+Fairway Market
+Gristedes
+D'Agostino|dagostino
+Earth Fare
+Natural Grocers
+Fresh Thyme
+New Seasons Market
+PCC Community Markets|pcc community
+Mom's Organic Market|moms organic|moms organic market
+Rouses Markets|rouses
+Brookshire's|brookshires
+Brookshire Brothers
+Tom Thumb
+Randalls
+United Supermarkets
+Lowes Foods
+Harveys Supermarket|harveys supermarket
+Sedano's|sedanos
+Fiesta Mart
+El Super
+Vallarta Supermarkets|vallarta
+Cardenas Markets|cardenas
+Northgate Market|northgate gonzalez
+H Mart|hmart|h mart
+99 Ranch|99 ranch market|ranch 99
+Patel Brothers|patel bros
+Lotte Plaza
+Great Wall Supermarket
+Seafood City
+Mitsuwa
+Uwajimaya
+Amazon Fresh|amazon fresh|amzn fresh
+Walmart Grocery|walmart grocery
+FreshDirect|fresh direct
+Peapod
+Thrive Market
+Misfits Market
+Imperfect Foods
+HelloFresh|hello fresh|hellofresh
+Blue Apron
+Home Chef
+Factor 75|factor75|factor meals
+Green Chef
+EveryPlate
+Sunbasket|sun basket
+Butcher Box|butcherbox
+Boxed
+Gopuff|go puff
+Weee|sayweee
+Total Wine|total wine more|total wine and more
+ABC Store|virginia abc|va abc
+BevMo
+Spec's Wines|specs wines|specs liquor
+Binny's|binnys
+Liquor Barn
+Fine Wine & Good Spirits|fine wine good spirits
+Wine.com|wine com
+Drizly
+
+## Food / Coffee
+Starbucks|starbucks store|starbucks card|sbux
+Dunkin'|dunkin|dunkin donuts|dunkin #
+Peet's Coffee|peets coffee|peets
+Tim Hortons
+Caribou Coffee
+Dutch Bros|dutch bros coffee
+The Coffee Bean|coffee bean tea leaf|coffee bean and tea leaf
+Biggby Coffee|biggby
+Scooter's Coffee|scooters coffee
+Philz Coffee|philz
+Blue Bottle Coffee|blue bottle
+Intelligentsia
+Black Rifle Coffee|black rifle
+Krispy Kreme
+Tropical Smoothie Cafe|tropical smoothie
+Smoothie King
+Jamba|jamba juice
+Teavana
+Gong Cha|gong cha
+Kung Fu Tea
+Coffee Beanery
+PJ's Coffee|pjs coffee
+Ziggi's Coffee|ziggis coffee
+7 Brew|7 brew coffee
+Foxtail Coffee
+La Colombe
+Stumptown Coffee|stumptown
+Nespresso
+Compass Coffee
+Swing's Coffee|swings coffee
+Rev Coffee
+
+## Food / Restaurants
+Longhorn Steakhouse|longhorn steak|longhorn steakhouse|longhorn stkhse
+Olive Garden|olive garden ital
+Red Lobster
+Outback Steakhouse|outback steak|outback
+Texas Roadhouse
+Applebee's|applebees|applebee s
+Chili's|chilis|chili s grill|chilis grill
+TGI Fridays|tgi fridays|tgif|fridays
+Ruby Tuesday
+Red Robin
+Buffalo Wild Wings|bww|buffalo wild|b dubs
+Cracker Barrel
+Bob Evans
+Denny's|dennys
+IHOP|ihop
+Waffle House
+Perkins
+First Watch
+Another Broken Egg|another broken egg
+Le Peep
+Biscuitville
+Bojangles
+Hardee's|hardees
+Carl's Jr|carls jr
+Cheesecake Factory|the cheesecake factory|cheesecake fac
+P.F. Chang's|pf changs|p f changs
+BJ's Restaurant|bjs restaurant|bjs brewhouse
+Yard House
+Maggiano's|maggianos
+Carrabba's|carrabbas
+Bonefish Grill|bonefish
+Fleming's|flemings steakhouse|flemings prime
+Ruth's Chris|ruths chris|ruth s chris
+Morton's|mortons steakhouse|mortons the steakhouse
+The Capital Grille|capital grille
+Seasons 52|seasons 52
+Eddie V's|eddie vs
+Bahama Breeze
+Del Frisco's|del friscos
+Fogo de Chao|fogo de chao
+Texas de Brazil
+LongHorn|longhorn #
+Logan's Roadhouse|logans roadhouse
+Saltgrass Steak House|saltgrass
+Black Angus Steakhouse|black angus
+Golden Corral
+Ryan's|ryans steak
+O'Charley's|ocharleys|o charleys
+Famous Dave's|famous daves
+Sonny's BBQ|sonnys bbq
+Dickey's Barbecue|dickeys barbecue|dickeys bbq
+Mission BBQ|mission bbq
+City Barbeque|city barbeque|city bbq
+Smokey Bones
+Hooters
+Twin Peaks
+Tilted Kilt
+Miller's Ale House|millers ale house|ale house
+World of Beer
+Old Chicago
+Granite City
+Gordon Biersch
+Rock Bottom Brewery|rock bottom
+Dave & Buster's|dave busters|dave and busters|dave buster
+Chuck E. Cheese|chuck e cheese
+Main Event
+Topgolf|top golf
+Benihana
+Kona Grill
+RA Sushi
+Abuelo's|abuelos
+Chuy's|chuys
+On The Border|on the border
+Uncle Julio's|uncle julios
+El Torito
+Chevys|chevys fresh mex
+Rio Grande Cafe
+Mi Cocina
+Cafe Rio|caferio
+Pappadeaux
+Pappasito's|pappasitos
+Joe's Crab Shack|joes crab shack
+Bubba Gump
+Landry's|landrys
+McCormick & Schmick's|mccormick schmicks
+Legal Sea Foods|legal seafoods|legal sea foods
+Captain D's|captain ds
+Long John Silver's|long john silvers|ljs
+Arthur Treacher's|arthur treachers
+Shake Shack|shakeshack
+Five Guys|five guys burgers
+In-N-Out|in n out|innout
+Whataburger
+Culver's|culvers
+Freddy's Frozen Custard|freddys frozen|freddys
+Smashburger
+Fuddruckers
+BurgerFi|burger fi
+Habit Burger|the habit|habit burger grill
+Steak 'n Shake|steak n shake|steaknshake
+Checkers
+Rally's|rallys
+Krystal
+White Castle
+Back Yard Burgers|back yard burgers
+Cook Out|cookout|cook out
+Zaxby's|zaxbys
+Raising Cane's|raising canes|canes
+Chick-fil-A|chick fil a|chickfila|cfa
+Popeyes|popeyes louisiana|popeye s
+KFC|kfc|kentucky fried
+Church's Chicken|churchs chicken|churchs texas chicken
+El Pollo Loco
+Bojangles'|bojangles
+Wingstop
+Wing Zone
+PDQ
+Slim Chickens
+Dave's Hot Chicken|daves hot chicken
+Golden Chick
+Lee's Famous Recipe|lees famous recipe
+McDonald's|mcdonalds|mcdonald s|mcd
+Burger King|burger king #|bk
+Wendy's|wendys|wendy s
+Arby's|arbys|arby s
+Taco Bell|taco bell #
+Jack in the Box|jack in the box
+Sonic Drive-In|sonic drive in|sonic drive|sonic
+Dairy Queen|dq grill|dairy queen
+Del Taco
+Taco John's|taco johns
+Taco Cabana
+Taco Bueno
+Qdoba|qdoba mexican
+Chipotle|chipotle mexican|chipotle online
+Moe's Southwest|moes southwest|moes sw grill
+Baja Fresh
+Rubio's|rubios
+Tijuana Flats
+Barberitos
+Salsarita's|salsaritas
+Chronic Tacos
+Torchy's Tacos|torchys tacos|torchys
+Velvet Taco
+Condado Tacos
+Subway|subway #|subway restaurant
+Jersey Mike's|jersey mikes|jersey mike s
+Jimmy John's|jimmy johns|jimmy john s
+Firehouse Subs|firehouse subs
+Potbelly|potbelly sandwich
+Jason's Deli|jasons deli
+McAlister's Deli|mcalisters deli|mcalisters
+Schlotzsky's|schlotzskys
+Which Wich|which wich
+Capriotti's|capriottis
+Quiznos
+Penn Station
+Blimpie
+Charleys Philly Steaks|charleys philly|charleys cheesesteaks
+Primo Hoagies
+Earl of Sandwich|earl of sandwich
+Panera Bread|panera|panera bread #
+Corner Bakery|corner bakery cafe
+Au Bon Pain
+Le Pain Quotidien
+Einstein Bros|einstein bros|einstein bagels
+Bruegger's|brueggers
+Noah's Bagels|noahs bagels
+Sweetgreen|sweetgreen
+Cava|cava grill|cava mezze
+Chopt|chopt creative salad
+Just Salad
+Salad and Go
+Mixt
+Tender Greens
+Zoe's Kitchen|zoes kitchen
+Roti
+Garbanzo
+Noodles & Company|noodles company|noodles and company|noodles co
+Pei Wei|pei wei asian
+Panda Express|panda express #
+P.F. Chang's To Go|pf changs to go
+Pick Up Stix
+Teriyaki Madness
+Waba Grill
+Flame Broiler
+Pho Hoa
+Kura Sushi
+Blaze Pizza|blaze pizza
+MOD Pizza|mod pizza
+Pieology
+&pizza|and pizza|andpizza
+Domino's|dominos|domino s|dominos pizza
+Pizza Hut|pizza hut #|pizzahut
+Papa John's|papa johns|papa john s
+Little Caesars|little caesars|little caesar s
+Papa Murphy's|papa murphys
+Marco's Pizza|marcos pizza
+Jet's Pizza|jets pizza
+Hungry Howie's|hungry howies
+Round Table Pizza|round table pizza
+Mountain Mike's|mountain mikes
+Cicis|cicis pizza|cici s pizza
+Sbarro
+Uno Pizzeria|uno pizzeria|uno chicago
+Donatos
+Mellow Mushroom
+Godfather's Pizza|godfathers pizza
+Pizza Inn
+Rosati's|rosatis
+Old Chicago Pizza
+California Pizza Kitchen|california pizza|cpk
+Bertucci's|bertuccis
+Villa Italian Kitchen|villa italian|villa pizza
+Fazoli's|fazolis
+Buca di Beppo|buca di beppo
+Romano's Macaroni Grill|macaroni grill
+Bravo Italian|bravo cucina
+Brio Italian|brio tuscan
+Auntie Anne's|auntie annes|auntie anne s
+Wetzel's Pretzels|wetzels pretzels
+Pretzelmaker
+Cinnabon
+Baskin-Robbins|baskin robbins|baskin
+Cold Stone Creamery|cold stone|coldstone
+Dairy Queen Treat
+Ben & Jerry's|ben jerrys|ben and jerrys
+Rita's Italian Ice|ritas italian ice|ritas
+Menchie's|menchies
+Yogurtland|yogurt land
+Pinkberry
+TCBY
+Sweet Frog|sweetfrog
+16 Handles
+Bruster's|brusters
+Handel's|handels ice cream
+Graeter's|graeters
+Kilwins
+Marble Slab|marble slab creamery
+Insomnia Cookies
+Crumbl|crumbl cookies
+Nothing Bundt Cakes|nothing bundt
+Duck Donuts
+Sprinkles
+Paris Baguette
+Tous les Jours|tous les jours
+85C Bakery|85c bakery|85 c bakery
+Great American Cookies|great american cookie
+Mrs. Fields|mrs fields
+Edible Arrangements|edible arrangements
+Tropical Sno
+Hurricane Grill
+Bar Louie
+Ruby's Diner|rubys diner
+Silver Diner
+Original Pancake House|original pancake
+Metro Diner
+Snooze|snooze an am eatery
+Hash House a Go Go|hash house
+Bob's Big Boy|bobs big boy|big boy
+Huddle House
+Shoney's|shoneys
+Friendly's|friendlys
+Big Boy
+Eat'n Park|eat n park
+Steak and Ale
+Village Inn
+Marie Callender's|marie callenders
+Coco's Bakery|cocos bakery
+Norms Restaurant|norms restaurant
+Rainforest Cafe|rainforest cafe
+Margaritaville|jimmy buffetts margaritaville
+Hard Rock Cafe|hard rock cafe
+Planet Hollywood
+Joe's Stone Crab|joes stone crab
+Ted's Montana Grill|teds montana grill
+Houlihan's|houlihans
+J. Alexander's|j alexanders
+Houston's|houstons restaurant
+Hillstone
+True Food Kitchen|true food
+North Italia
+Flower Child
+Fox Restaurant Concepts|fox restaurant
+Grimaldi's|grimaldis
+Lombardi's|lombardis
+Firebirds|firebirds wood fired
+Cooper's Hawk|coopers hawk
+Ocean Prime
+Stoney River|stoney river
+Ted's Bulletin|teds bulletin
+Clyde's|clydes restaurant
+Old Ebbitt Grill|old ebbitt
+Founding Farmers|founding farmers
+Silver Diner
+Mission BBQ #
+Shake Shack #
+DoorDash|doordash|dd doordash|doordash dashpass
+Grubhub|grubhub|grubhubfood|grub hub
+Uber Eats|uber eats|ubereats|uber trip eats
+Postmates
+Caviar
+Seamless
+ezCater|ezcater
+Waitr
+ChowNow|chownow
+Toast Online Ordering|toast tab
+Olo Ordering|olo com
+Slice Pizza|slicelife|slice pizza
+Snackpass
+
+## Transportation / Fuel
+Shell|shell oil|shell service|shell station
+Exxon|exxonmobil|exxon mobil
+Mobil|mobil oil
+Chevron
+Texaco
+BP|bp#|bp oil|bp products
+Amoco
+Sunoco
+Citgo
+Valero
+Marathon Petro|marathon petro|marathon oil
+Speedway
+Phillips 66|phillips 66|p66
+Conoco
+76|76 gas|union 76
+Sinclair
+Gulf Oil|gulf oil
+Hess|hess express
+Wawa|wawa #
+Sheetz
+Royal Farms|royal farms #
+7-Eleven|7 eleven|7eleven|seven eleven
+Circle K
+QuikTrip|quiktrip|qt
+RaceTrac|racetrac
+RaceWay|raceway
+Murphy USA|murphy usa|murphy oil
+Murphy Express
+Casey's|caseys general|caseys
+Kum & Go|kum go|kum and go
+Love's Travel|loves travel|loves country|love s travel
+Pilot Travel Center|pilot travel|pilot flying j|pilot
+Flying J|flying j
+TA Travel Center|ta travel|travelcenters of america|petro stopping
+Buc-ee's|buc ees|bucees
+Stewart's Shops|stewarts shops
+Cumberland Farms
+GetGo|get go
+Kwik Trip|kwik trip
+Kwik Star
+Holiday Stationstores|holiday stationstore|holiday station
+Thorntons
+Rutter's|rutters
+Turkey Hill|turkey hill minit
+Sheetz Fuel
+Weigel's|weigels
+Kangaroo Express|kangaroo express
+Mapco
+Fas Mart|fas mart
+Go-Mart|go mart
+Tiger Mart
+Exxon Tiger Mart
+Mobil Mart
+Sam's Club Gas|sams club fuel|sams fuel
+BJ's Gas|bjs gas|bjs fuel
+Kroger Fuel|kroger fuel
+Safeway Fuel|safeway fuel
+Giant Gas|giant gas
+Weis Gas|weis gas
+Harris Teeter Fuel|harris teeter fuel
+Walmart Fuel|walmart fuel|murphy usa walmart
+Costco Gas|costco gasoline|costco gas
+Tesla Supercharger|tesla supercharger|tesla inc supercharger
+ChargePoint|chargepoint
+Electrify America|electrify america
+EVgo|evgo
+Blink Charging|blink charging
+
+## Transportation / Parking and tolls
+E-ZPass|e zpass|ezpass|e z pass|ez pass
+SunPass|sun pass
+FasTrak|fastrak
+I-Pass|i pass|ipass
+NTTA|ntta tolltag
+TxTag|txtag
+Peach Pass|peachpass
+NC Quick Pass|nc quick pass
+Good To Go|good to go wa
+PikePass|pikepass
+Toll Road|toll road
+Dulles Toll Road|dulles toll
+Elizabeth River Crossings|elizabeth river crossing|erc toll
+Chesapeake Bay Bridge Tunnel|cbbt
+Express Lanes|transurban|495 express|95 express
+ParkMobile|parkmobile|park mobile
+SpotHero|spothero|spot hero
+ParkWhiz|parkwhiz
+SP+|sp parking|sp plus
+LAZ Parking|laz parking
+ABM Parking|abm parking
+Impark
+Premium Parking|premium parking
+Passport Parking|passport parking
+Pay By Phone|paybyphone|pay by phone
+ParkChicago
+Towne Park
+Ace Parking
+Diamond Parking
+Republic Parking
+Propark
+Interstate Parking
+Airport Parking|airport parking
+The Parking Spot|parking spot
+Park N Fly|park n fly|parknfly
+Way.com|way com parking
+Parking Meter|parking meter
+Metropolis|metropolis parking
+Reef Parking|reef parking
+
+## Transportation / Car maintenance
+Jiffy Lube|jiffy lube
+Valvoline|valvoline instant|valvoline express
+Take 5 Oil Change|take 5 oil|take 5
+Grease Monkey
+Midas
+Meineke
+Pep Boys|pep boys
+Firestone|firestone complete|firestone auto
+Goodyear|goodyear auto|goodyear tire
+Discount Tire|discount tire
+America's Tire|americas tire
+Tire Kingdom
+NTB|ntb tire|national tire battery
+Mavis|mavis discount|mavis tire
+Monro|monro muffler|monro auto
+Les Schwab|les schwab
+Big O Tires|big o tires
+Tires Plus
+Christian Brothers Automotive|christian brothers auto
+Precision Tune|precision tune auto
+Express Oil Change|express oil change
+Mr. Lube|mr lube
+Brakes Plus|brakes plus
+Caliber Collision|caliber collision
+Gerber Collision|gerber collision
+Maaco
+Service King
+Safelite|safelite autoglass
+AutoZone|autozone|auto zone
+Advance Auto Parts|advance auto|advance auto parts
+O'Reilly Auto Parts|oreilly auto|o reilly auto|oreilly
+NAPA Auto Parts|napa auto|napa store
+CarQuest|carquest
+Car Wash|car wash|carwash
+Mister Car Wash|mister car wash
+Tidal Wave Auto Spa|tidal wave auto
+Zips Car Wash|zips car wash
+Take 5 Car Wash
+Autobell|autobell car wash
+Waterway Carwash|waterway car wash
+Splash Car Wash
+Quick Quack|quick quack
+Tommy's Express|tommys express
+Mike's Carwash|mikes carwash
+Wash Depot
+Flagship Carwash|flagship car wash
+Virginia DMV|va dmv|virginia dmv|dmv va
+DMV|dmv
+AAA|aaa membership|aaa mid atlantic|aaa club
+
+## Transportation / Car payment
+Toyota Financial|toyota financial|toyota motor credit|tfs
+Honda Financial|honda financial|american honda finance|honda finance
+Ford Credit|ford credit|ford motor credit
+GM Financial|gm financial
+Ally Auto|ally auto
+Nissan Motor Acceptance|nissan finance|nmac
+Hyundai Motor Finance|hyundai motor finance|hyundai capital
+Kia Motors Finance|kia finance|kia motors finance
+Subaru Motors Finance|subaru motors finance|subaru finance
+Mazda Financial|mazda financial
+BMW Financial|bmw financial|bmw fs
+Mercedes-Benz Financial|mercedes benz financial|mbfs
+Lexus Financial|lexus financial
+VW Credit|vw credit|volkswagen credit
+Audi Financial|audi financial
+Tesla Lease|tesla lease|tesla finance
+Carvana Payment|carvana
+CarMax Auto Finance|carmax auto finance|carmax
+Chase Auto|chase auto
+Capital One Auto|capital one auto|capital one auto finance
+Santander Consumer|santander consumer|chrysler capital
+
+## Transportation
+Uber|uber trip|uber technologies|uber com|uber bv
+Lyft|lyft ride|lyft inc
+Waymo
+Curb Taxi|curb taxi|curb mobility
+Via Transportation
+Amtrak|amtrak
+Greyhound
+Megabus
+FlixBus|flixbus
+WMATA|wmata|metro smartrip|smartrip
+GRTC|grtc transit
+SEPTA|septa
+MTA|mta nyct|nyc transit|omny
+MBTA|mbta
+BART|bart clipper|clipper card
+CTA|cta ventra|ventra
+MARTA|marta
+Lime Scooters|lime scooter|limebike
+Bird Rides|bird rides
+Capital Bikeshare|capital bikeshare
+Citi Bike|citibike
+Divvy
+Zipcar|zipcar
+Turo
+Getaround
+
+## Utilities / Electric and gas
+Dominion Energy|dominion energy|dominion va power|dominion virginia power|dom energy
+Appalachian Power|appalachian power|aep appalachian
+Duke Energy|duke energy|duke energy progress
+Pepco|pepco
+BGE|bge|baltimore gas electric
+Delmarva Power|delmarva
+Atlantic City Electric|atlantic city electric
+ComEd|comed
+PECO|peco energy|peco
+PPL Electric|ppl electric|ppl utilities
+PSE&G|pseg|pse g|public service electric
+Con Edison|con edison|coned|consolidated edison
+National Grid|national grid
+Eversource|eversource
+Georgia Power|georgia power
+Alabama Power|alabama power
+Florida Power & Light|fpl|florida power light
+TECO|teco energy|tampa electric
+Entergy|entergy
+Xcel Energy|xcel energy
+Ameren|ameren
+Evergy|evergy
+Consumers Energy|consumers energy
+DTE Energy|dte energy
+FirstEnergy|firstenergy|first energy
+Ohio Edison
+Penelec
+Met-Ed|met ed
+JCP&L|jcp l|jcpl
+West Penn Power|west penn power
+Mon Power|mon power
+Potomac Edison|potomac edison
+AEP|aep ohio|american electric power
+Southern California Edison|southern california edison|sce
+PG&E|pg e|pge|pacific gas electric|pacific gas and electric
+SDG&E|sdg e|sdge|san diego gas
+SMUD|smud
+LADWP|ladwp
+Puget Sound Energy|puget sound energy|pse
+Portland General Electric|portland general
+PacifiCorp|pacificorp|pacific power|rocky mountain power
+Idaho Power|idaho power
+NV Energy|nv energy
+APS|arizona public service
+SRP|salt river project|srp power
+TXU Energy|txu energy
+Reliant Energy|reliant energy
+Oncor|oncor
+CenterPoint Energy|centerpoint energy|centerpoint
+Austin Energy
+CPS Energy|cps energy
+OG&E|oge|oklahoma gas electric
+Westar
+Sempra
+Washington Gas|washington gas|wgl
+Columbia Gas|columbia gas
+Virginia Natural Gas|virginia natural gas|vng
+Piedmont Natural Gas|piedmont natural gas
+Atmos Energy|atmos energy
+Spire Energy|spire energy|spire gas
+Southwest Gas|southwest gas
+Nicor Gas|nicor gas
+Peoples Gas|peoples gas
+SoCalGas|socalgas|southern california gas
+NW Natural|nw natural
+Questar Gas
+Dominion Energy Gas
+UGI Utilities|ugi utilities|ugi
+Suburban Propane|suburban propane
+AmeriGas|amerigas
+Ferrellgas|ferrellgas
+Blue Rhino
+Heritage Propane
+Rappahannock Electric|rappahannock electric|rec coop
+Shenandoah Valley Electric|svec
+Northern Virginia Electric|novec
+Central Virginia Electric|cvec
+Mecklenburg Electric|meckelec|mecklenburg electric
+Prince George Electric
+Craig-Botetourt Electric
+BARC Electric
+Southside Electric|southside electric coop|sec coop
+A&N Electric
+Northern Neck Electric|northern neck electric|nnec
+Dominion Energy Virginia
+
+## Utilities / Water
+Henrico County Utilities|henrico utilities|henrico county utility|henrico water
+Chesterfield Utilities|chesterfield utilities|chesterfield water
+City of Richmond Utilities|richmond utilities|city of richmond dpu
+Fairfax Water|fairfax water
+Loudoun Water|loudoun water
+Arlington Water
+Prince William Water|prince william water|pwcsa
+Virginia American Water|virginia american water
+American Water|american water|amwater
+Aqua America|aqua america|aqua pennsylvania|aqua virginia
+Essential Utilities
+DC Water|dc water|dc wasa
+WSSC Water|wssc water|wssc
+Hampton Roads Sanitation|hrsd
+Norfolk Utilities|norfolk utilities
+Virginia Beach Public Utilities|virginia beach public utilities|vb utilities
+Newport News Waterworks|newport news waterworks
+Charlotte Water
+Atlanta Watershed
+California Water Service|cal water|california water
+San Jose Water
+Golden State Water
+SJW
+Middlesex Water
+Artesian Water
+Connecticut Water
+York Water
+Pennsylvania American Water|pa american water
+New Jersey American Water|nj american water
+Waste Management|waste management|wm ezpay|wm corporate
+Republic Services|republic services
+Waste Connections|waste connections
+GFL Environmental|gfl environmental
+County Waste|county waste
+Rumpke|rumpke
+Casella|casella waste
+Advanced Disposal
+
+## Utilities / Internet and phone
+Comcast|comcast cable|comcast xfinity
+Xfinity|xfinity mobile|xfinity com
+Verizon|verizon wireless|vzw|verizon wrls|verizon fios|fios
+AT&T|at t|att|att uverse|att wireless|at t mobility
+T-Mobile|t mobile|tmobile
+Sprint
+Spectrum|spectrum|charter comm|charter communications
+Cox Communications|cox comm|cox communications|cox cable
+Optimum|optimum|altice|cablevision
+Frontier Communications|frontier comm|frontier communications
+CenturyLink|centurylink|century link
+Lumen|lumen
+Brightspeed
+Windstream|windstream|kinetic by windstream
+Mediacom|mediacom
+WOW!|wow internet|wideopenwest
+RCN|rcn
+Astound Broadband|astound
+Grande Communications
+Wave Broadband
+Sparklight|sparklight|cable one
+Suddenlink
+Consolidated Communications|consolidated comm
+Shentel|shentel|glo fiber
+Google Fiber|google fiber
+Starlink|starlink|spacex
+HughesNet|hughesnet
+Viasat|viasat|exede
+Ting|ting mobile|ting internet
+Metronet|metronet
+Ziply Fiber|ziply
+TDS Telecom|tds telecom
+Breezeline|breezeline|atlantic broadband
+All Points Broadband|all points broadband
+Firefly Fiber|firefly fiber
+Mint Mobile|mint mobile
+Visible|visible wireless
+Cricket Wireless|cricket wireless|cricket comm
+Boost Mobile|boost mobile
+Metro by T-Mobile|metro by t mobile|metropcs|metro pcs
+US Cellular|us cellular|uscellular
+Consumer Cellular|consumer cellular
+Google Fi|google fi
+Straight Talk|straight talk
+Tracfone|tracfone
+Total Wireless|total wireless
+Republic Wireless|republic wireless
+Tello|tello mobile
+Lively Jitterbug|lively jitterbug|greatcall|jitterbug
+US Mobile|us mobile
+Spectrum Mobile|spectrum mobile
+Ooma|ooma
+Vonage|vonage
+MagicJack|magicjack
+Google Voice|google voice
+RingCentral|ringcentral
+DirecTV|directv|direct tv
+Dish Network|dish network|dish
+Sling TV|sling tv|sling com
+YouTube TV|youtube tv|youtubetv
+Hulu Live|hulu live
+fuboTV|fubotv|fubo
+Philo|philo tv
+
+## Entertainment / Subscriptions
+Netflix|netflix com|netflix inc
+Spotify|spotify usa|spotify com
+Hulu|hulu com|hulu llc
+Disney Plus|disney plus|disneyplus|disney streaming
+HBO Max|hbo max|hbomax|max com
+HBO|hbo
+Paramount Plus|paramount plus|paramountplus|cbs all access
+Peacock|peacock tv|peacocktv
+Apple Services|apple com bill|apple com|itunes|apple music|apple tv|icloud
+Amazon Prime|amazon prime|prime video|amzn prime|amazon prime membership|prime membership
+Audible|audible com|audible inc
+Kindle Unlimited|kindle unlimited|kindle svcs|kindle
+YouTube Premium|youtube premium|youtube music|google youtube
+Google One|google one|google storage
+Google Play|google play|google services
+Microsoft 365|microsoft 365|microsoft office|msft|microsoft store|xbox
+Dropbox|dropbox
+Box.com|box com
+Adobe|adobe|adobe systems|adobe creative
+Canva|canva
+Evernote|evernote
+1Password|1password|agilebits
+LastPass|lastpass
+Dashlane|dashlane
+Bitwarden|bitwarden
+NordVPN|nordvpn|nord vpn
+ExpressVPN|expressvpn
+Norton|norton|nortonlifelock|gen digital
+McAfee|mcafee
+Kaspersky
+Malwarebytes|malwarebytes
+LifeLock|lifelock
+Aura|aura identity
+Identity Guard
+Experian|experian
+Equifax|equifax
+TransUnion|transunion
+SiriusXM|siriusxm|sirius xm|sirius radio
+Pandora|pandora media|pandora com
+Tidal|tidal music
+Deezer|deezer
+SoundCloud|soundcloud
+iHeartRadio|iheartradio
+Apple One|apple one
+Apple Arcade
+ESPN Plus|espn plus|espnplus|espn
+MLB.TV|mlb tv|mlb com
+NFL Plus|nfl plus|nfl sunday ticket|nfl game pass
+NBA League Pass|nba league pass
+NHL.TV|nhl tv
+DAZN|dazn
+Showtime|showtime
+Starz|starz
+MGM Plus|mgm plus|epix
+AMC Plus|amc plus
+BritBox|britbox
+Acorn TV|acorn tv|acorntv
+Shudder|shudder
+Crunchyroll|crunchyroll
+Funimation
+Discovery Plus|discovery plus|discoveryplus
+Philo Subscription
+Frndly TV|frndly tv
+Vudu|vudu|fandango at home
+Fandango|fandango
+MoviePass|moviepass
+Regal Unlimited|regal unlimited
+AMC Stubs|amc stubs|amc a list
+Patreon|patreon
+Substack|substack
+Medium.com|medium com
+New York Times|nytimes|ny times|new york times|nyt
+Washington Post|washington post|washpost|wapo
+Wall Street Journal|wall street journal|wsj|dow jones
+Richmond Times-Dispatch|richmond times dispatch|times dispatch
+The Atlantic|the atlantic|theatlantic
+The New Yorker|new yorker
+The Economist|economist|the economist
+Bloomberg|bloomberg
+Barron's|barrons
+Financial Times|financial times|ft com
+USA Today|usa today
+Los Angeles Times|la times|los angeles times
+Boston Globe|boston globe
+Chicago Tribune|chicago tribune
+Apple News|apple news
+Readly
+Zinio
+Scribd|scribd
+Everand
+Blinkist|blinkist
+MasterClass|masterclass
+Duolingo|duolingo
+Babbel|babbel
+Rosetta Stone|rosetta stone
+Headspace|headspace
+Calm|calm com|calm app
+Noom|noom
+WW|weight watchers|ww international
+MyFitnessPal|myfitnesspal
+Strava|strava
+Peloton|peloton|onepeloton
+Apple Fitness|apple fitness
+Fitbit Premium|fitbit
+Garmin Connect|garmin
+Whoop|whoop
+Zwift|zwift
+Ancestry|ancestry com|ancestry
+23andMe|23andme
+MyHeritage|myheritage
+Newspapers.com|newspapers com
+Match.com|match com
+Chegg|chegg
+Grammarly|grammarly
+ChatGPT|openai|chatgpt
+Claude.ai|anthropic|claude ai
+Perplexity|perplexity
+Midjourney|midjourney
+GitHub|github
+Zoom|zoom us|zoom video
+Slack|slack
+Notion|notion so|notion labs
+Todoist|todoist
+Squarespace|squarespace
+Wix|wix com
+GoDaddy|godaddy
+Namecheap|namecheap
+Google Workspace|google workspace|google gsuite|gsuite
+iCloud Storage|icloud storage
+Backblaze|backblaze
+Carbonite|carbonite
+SimpliSafe|simplisafe
+ADT|adt security|adt
+Vivint|vivint
+Arlo|arlo
+Nest Aware|nest aware|google nest
+Wyze|wyze
+Blink|blink subscription
+Brinks Home|brinks home
+Dollar Shave Club|dollar shave club
+Harry's Razors|harrys com|harrys razors
+BarkBox|barkbox|bark box
+Birchbox
+Ipsy|ipsy
+FabFitFun|fabfitfun
+Stitch Fix|stitch fix|stitchfix
+Rent the Runway|rent the runway
+Walmart Plus|walmart plus|walmart membership
+Instacart Plus|instacart express|instacart plus
+DashPass|dashpass
+Uber One|uber one|uber pass
+Grubhub Plus|grubhub plus
+Costco Membership|costco membership
+Sam's Club Membership|sams club membership
+BJ's Membership|bjs membership
+SimpleFIN|simplefin|simplefin bridge
+Quicken|quicken
+YNAB|ynab|you need a budget
+Monarch Money|monarch money
+Copilot Money|copilot money
+TurboTax|turbotax|intuit turbotax
+H&R Block Online|hrblock online
+TaxAct|taxact
+FreeTaxUSA|freetaxusa
+Morningstar|morningstar
+Seeking Alpha|seeking alpha|seekingalpha
+Motley Fool|motley fool|fool com
+Value Line|value line
+Kiplinger|kiplinger
+Consumer Reports|consumer reports
+AARP|aarp membership|aarp
+Xbox Game Pass|xbox game pass|xbox live
+PlayStation Plus|playstation|sony playstation|psn
+Nintendo|nintendo
+Steam|steam games|steampowered
+Epic Games|epic games
+EA Play|ea play|electronic arts
+Twitch|twitch
+Discord|discord
+Roblox|roblox
+Apple Arcade Subscription
+Tinder|tinder
+Bumble|bumble
+LinkedIn|linkedin
+Hinge
+Shutterfly|shutterfly
+Snapfish|snapfish
+Mixbook|mixbook
+Chatbooks|chatbooks
+Amazon Music|amazon music|amzn music
+Amazon Kids+|amazon kids
+Audible Plus
+
+## Entertainment / Events
+Ticketmaster|ticketmaster|tm ticketmaster
+Live Nation|live nation|livenation
+StubHub|stubhub
+SeatGeek|seatgeek
+Vivid Seats|vivid seats|vividseats
+Eventbrite|eventbrite
+AXS|axs com|axs tickets
+Etix|etix
+Tix.com|tix com
+TodayTix|todaytix
+Fever|feverup
+Broadway.com|broadway com
+Telecharge|telecharge
+Gametime|gametime
+Tickets.com|tickets com
+AMC Theatres|amc theatres|amc theaters|amc
+Regal Cinemas|regal cinemas|regal theaters|regal
+Cinemark|cinemark
+Marcus Theatres|marcus theatres
+Harkins Theatres|harkins
+Alamo Drafthouse|alamo drafthouse
+Studio Movie Grill|studio movie grill
+Showcase Cinemas|showcase cinemas
+Cinépolis|cinepolis
+Landmark Theatres|landmark theatres
+Angelika
+IPIC|ipic theaters
+Movie Tavern|movie tavern
+Bow Tie Cinemas|bow tie cinemas
+Kings Dominion|kings dominion
+Busch Gardens|busch gardens
+Six Flags|six flags
+Cedar Point|cedar fair
+Carowinds|carowinds
+Kings Island|kings island
+Hersheypark|hersheypark
+Dollywood|dollywood
+Universal Studios|universal studios|universal orlando|universal parks
+Walt Disney World|walt disney world|wdw|disney resort|disneyland
+SeaWorld|seaworld|sea world
+LEGOLAND|legoland
+Great Wolf Lodge|great wolf lodge
+Water Country USA|water country
+Colonial Williamsburg|colonial williamsburg
+Smithsonian|smithsonian
+Virginia Museum of Fine Arts|vmfa
+Science Museum of Virginia|science museum of va
+Maymont|maymont
+Lewis Ginter Botanical|lewis ginter
+Richmond Symphony|richmond symphony
+Altria Theater|altria theater
+Dominion Energy Center|dominion energy center
+The National Richmond|the national
+Kennedy Center|kennedy center
+Wolf Trap|wolf trap
+Smithsonian Store
+National Zoo
+Zoo|zoo
+Aquarium|aquarium
+Georgia Aquarium
+Monterey Bay Aquarium
+Museum|museum
+Bowlero|bowlero|amf bowling
+Round1|round1|round 1 bowling
+Sky Zone|sky zone
+Urban Air|urban air
+Main Event Entertainment
+Pinstripes
+Lucky Strike|lucky strike
+Escape Room|escape room
+Topgolf Swing Suite
+Drive Shack|drive shack
+Puttshack|puttshack
+iFLY|ifly indoor
+Recreation.gov|recreation gov|recreationgov
+National Park Service|national park service|nps
+Virginia State Parks|virginia state parks|va state parks|dcr state parks
+Reserve America|reserveamerica
+
+## Entertainment / Hobbies
+Michaels|michaels stores|michaels #
+Hobby Lobby|hobby lobby
+Jo-Ann|joann|jo ann|joann stores|joann fabric
+A.C. Moore|ac moore
+Blick Art Materials|blick art|dick blick
+Guitar Center|guitar center
+Sweetwater|sweetwater sound|sweetwater com
+Sam Ash|sam ash
+Musician's Friend|musicians friend
+Reverb|reverb com
+Barnes & Noble|barnes noble|barnes and noble|bn com
+Books-A-Million|books a million|bam
+Half Price Books|half price books
+Powell's Books|powells books
+Bookshop.org|bookshop org
+ThriftBooks|thriftbooks
+AbeBooks|abebooks
+Book Depository
+Better World Books|better world books
+GameStop|gamestop|game stop
+Games Workshop|games workshop
+Dick's Sporting Goods|dicks sporting|dick s sporting|dicks sporting goods
+Academy Sports|academy sports
+Bass Pro Shops|bass pro|bass pro shops
+Cabela's|cabelas
+REI|rei|rei com|rei coop
+Gander Outdoors|gander outdoors|gander mountain
+Scheels|scheels
+Big 5 Sporting Goods|big 5 sporting
+Hibbett Sports|hibbett
+Golf Galaxy|golf galaxy
+PGA Tour Superstore|pga tour superstore|pga superstore
+Golfsmith
+Edwin Watts Golf|edwin watts
+Golf Now|golfnow
+GolfPass|golfpass
+TeeOff|teeoff
+Callaway|callaway golf
+TaylorMade|taylormade
+Titleist|titleist
+Orvis|orvis
+West Marine|west marine
+Boat US|boatus
+Backcountry|backcountry com
+Moosejaw|moosejaw
+Sierra Trading Post|sierra trading|sierra com
+Camping World|camping world
+KOA|koa kampgrounds|koa
+Harbor Freight|harbor freight
+Woodcraft|woodcraft
+Rockler|rockler
+Micro Center|micro center
+Adafruit|adafruit
+SparkFun|sparkfun
+B&H Photo|b h photo|bh photo|bhphotovideo|b and h photo
+Adorama|adorama
+KEH Camera|keh camera
+Jerry's Artarama|jerrys artarama
+Ravelry
+Spoonflower|spoonflower
+Cricut|cricut
+Shutterstock|shutterstock
+Lego|lego store|lego shop|lego com
+Build-A-Bear|build a bear
+Toys"R"Us|toys r us
+Fat Brain Toys
+Chewy Hobby
+Petco Aquatics
+Bike Shop|bike shop|bicycle
+Trek Bicycle|trek bicycle|trek bikes
+Specialized Bikes|specialized bicycle
+Golf Course|golf course|golf club|country club|golf ctr
+Driving Range|driving range
+Bowling|bowling
+Fishing License|fishing license|dwr license|go outdoors va
+Virginia DWR|virginia dwr|dwr va
+Ancestry Hobby
+
+## Shopping / General merchandise
+Amazon|amazon com|amazon mktp|amazon mktplace|amzn mktp|amzn com|amazon marketplace|amazon retail|amzn|amazon digital|amazon reta|amazon services
+Target|target com|target t|target store|target #
+Walmart|walmart com|wal mart|walmart supercenter|wm supercenter|walmart store
+Etsy|etsy com
+Kohl's|kohls|kohl s
+Macy's|macys|macy s|macys com
+JCPenney|jcpenney|jc penney|jcp
+Nordstrom|nordstrom|nordstrom com
+Nordstrom Rack|nordstrom rack
+Dillard's|dillards
+Belk|belk
+Bloomingdale's|bloomingdales
+Saks Fifth Avenue|saks fifth|saks com|saks off 5th
+Neiman Marcus|neiman marcus
+Lord & Taylor|lord taylor
+Boscov's|boscovs
+Von Maur|von maur
+TJ Maxx|tj maxx|tjmaxx|t j maxx
+Marshalls|marshalls
+HomeGoods|homegoods|home goods
+HomeSense|homesense
+Ross|ross stores|ross dress for less
+Burlington|burlington stores|burlington coat
+Big Lots|big lots
+Ollie's Bargain Outlet|ollies bargain|ollies
+Dollar Tree|dollar tree
+Dollar General|dollar general|dollar gen|dg store
+Family Dollar|family dollar
+Five Below|five below
+Fred's
+99 Cents Only|99 cents only
+Tuesday Morning|tuesday morning
+Gabe's|gabes
+Christmas Tree Shops
+Best Buy|best buy|bestbuy|best buy com
+Apple Store|apple store|apple online store|apple retail
+Microsoft Store Retail
+Staples|staples|staples com
+Office Depot|office depot|officemax|office max|odp
+FedEx Office|fedex office|fedex kinkos
+UPS Store|the ups store|ups store
+USPS|usps|usps com|us postal service|postal service
+FedEx|fedex
+UPS|ups
+DHL|dhl
+Stamps.com|stamps com
+eBay|ebay|ebay com|ebay inc
+Temu|temu|temu com
+Shein|shein|shein com
+AliExpress|aliexpress
+Wish.com|wish com
+Overstock|overstock|overstock com
+Wayfair|wayfair|wayfair com
+QVC|qvc
+HSN|hsn
+Zulily|zulily
+Groupon|groupon
+Woot|woot
+Newegg|newegg
+Chewy|chewy|chewy com
+Petco|petco
+PetSmart|petsmart
+Pet Supplies Plus|pet supplies plus
+Pet Valu|pet valu
+Tractor Supply|tractor supply|tractor supply co
+Rural King|rural king
+Fleet Farm|fleet farm|mills fleet farm
+Southern States|southern states
+Bed Bath & Beyond|bed bath beyond|bed bath and beyond|bbby
+Container Store|the container store|container store
+At Home Store|at home store
+Kirkland's|kirklands
+World Market|cost plus world market|world market
+Pier 1|pier 1|pier one
+Yankee Candle|yankee candle
+Bath & Body Works|bath body works|bath and body works|bbw
+Hallmark|hallmark
+Party City|party city
+Spencer's|spencers gifts
+Things Remembered
+Brookstone|brookstone
+Sharper Image|sharper image
+Sur La Table|sur la table
+Williams-Sonoma|williams sonoma|williams-sonoma
+Crate & Barrel|crate barrel|crate and barrel
+CB2|cb2
+Pottery Barn|pottery barn
+West Elm|west elm
+Restoration Hardware|restoration hardware|rh
+Wal-Mart Neighborhood Market|walmart neighborhood|wm neighborhood
+Kroger Marketplace
+Hammacher Schlemmer|hammacher schlemmer
+L.L.Bean|ll bean|llbean|l l bean
+Lands' End|lands end|landsend
+Duluth Trading|duluth trading
+Vermont Country Store|vermont country store
+Lakeside Collection|lakeside collection
+Harriet Carter
+Miles Kimball
+Walter Drake
+
+## Shopping / Clothing
+Old Navy|old navy|oldnavy
+Gap|gap store|gap us|gap outlet|gap com|gap factory
+Banana Republic|banana republic
+Athleta|athleta
+J.Crew|j crew|jcrew|j crew factory
+Madewell|madewell
+Ann Taylor|ann taylor|anntaylor
+LOFT|loft outlet|ann taylor loft
+Talbots|talbots
+Chico's|chicos|chico s
+White House Black Market|white house black market|whbm
+Soma|soma intimates
+Coldwater Creek|coldwater creek
+J.Jill|j jill|jjill
+Christopher & Banks|christopher banks
+Dress Barn|dressbarn
+Lane Bryant|lane bryant
+Torrid|torrid
+Ashley Stewart
+Catherines
+Express|express store|express com
+Abercrombie & Fitch|abercrombie|abercrombie fitch
+Hollister|hollister co
+American Eagle|american eagle|ae outfitters|aerie
+Aéropostale|aeropostale
+Forever 21|forever 21|forever21
+H&M|h m|hm com|h and m
+Zara|zara|zara usa
+Uniqlo|uniqlo
+Urban Outfitters|urban outfitters
+Free People|free people
+Anthropologie|anthropologie
+Lululemon|lululemon|lululemon athletica
+Nike|nike|nike com|nike store
+Adidas|adidas
+Under Armour|under armour
+Puma|puma
+New Balance|new balance
+Reebok|reebok
+Columbia Sportswear|columbia sportswear|columbia sports
+The North Face|north face|the north face
+Patagonia|patagonia
+Eddie Bauer|eddie bauer
+Vineyard Vines|vineyard vines
+Brooks Brothers|brooks brothers
+Jos. A. Bank|jos a bank|josabank
+Men's Wearhouse|mens wearhouse|men s wearhouse
+Ralph Lauren|ralph lauren|polo ralph
+Tommy Hilfiger|tommy hilfiger
+Calvin Klein|calvin klein
+Levi's|levis|levi strauss|levi s
+Wrangler|wrangler
+Carhartt|carhartt
+Dickies|dickies
+Bonobos|bonobos
+Untuckit|untuckit
+Johnston & Murphy|johnston murphy
+Peter Millar|peter millar
+Tommy Bahama|tommy bahama
+Chubbies|chubbies
+Southern Tide|southern tide
+Faherty|faherty
+Everlane|everlane
+Quince|quince|onequince
+ThredUp|thredup
+Poshmark|poshmark
+The RealReal|the realreal|realreal
+Goodwill|goodwill
+Salvation Army|salvation army thrift|salvation army
+Savers|savers|value village
+Plato's Closet|platos closet
+DSW|dsw|designer shoe warehouse
+Famous Footwear|famous footwear
+Foot Locker|foot locker|footlocker
+Finish Line|finish line
+Champs Sports|champs sports
+Rack Room Shoes|rack room shoes|rack room
+Shoe Carnival|shoe carnival
+Payless ShoeSource|payless
+Zappos|zappos
+Skechers|skechers
+Clarks|clarks
+Ecco|ecco
+Allbirds|allbirds
+Hoka|hoka
+Brooks Running|brooks running
+Fleet Feet|fleet feet
+Road Runner Sports|road runner sports
+Red Wing Shoes|red wing shoes
+Crocs|crocs
+UGG|ugg
+Birkenstock|birkenstock
+Carter's|carters|carter s
+OshKosh|oshkosh
+The Children's Place|childrens place|the childrens place
+Gymboree|gymboree
+Janie and Jack|janie and jack
+Claire's|claires
+Victoria's Secret|victorias secret|victoria s secret
+Fredericks
+Hanes|hanes|hanesbrands
+Jockey|jockey
+Spanx|spanx
+Kay Jewelers|kay jewelers
+Zales|zales
+Jared|jared jewelry|jared the galleria
+Pandora Jewelry|pandora jewelry
+Tiffany & Co|tiffany co|tiffany and co
+Signet Jewelers|signet
+Fossil|fossil
+Sunglass Hut|sunglass hut
+Coach Store|coach store|coach outlet
+Michael Kors|michael kors
+Kate Spade|kate spade
+Vera Bradley|vera bradley
+Tumi|tumi
+Samsonite|samsonite
+Dry Cleaners|dry clean|cleaners|dry cleaning
+Tailor|tailor|alterations
+
+## Shopping / Home goods
+The Home Depot|home depot|homedepot|the home depot|home depot com
+Lowe's|lowes|lowe s|lowes com|lowes home
+Menards|menards
+Ace Hardware|ace hardware|ace hdwe
+True Value|true value
+Do it Best|do it best
+84 Lumber|84 lumber
+Sherwin-Williams|sherwin williams|sherwin-williams
+Benjamin Moore|benjamin moore
+PPG Paints|ppg paints
+Floor & Decor|floor decor|floor and decor
+LL Flooring|ll flooring|lumber liquidators
+Tile Shop|the tile shop|tile shop
+Harbor Freight Tools
+Northern Tool|northern tool
+IKEA|ikea
+Ashley Furniture|ashley furniture|ashley homestore|ashley home
+Rooms To Go|rooms to go
+Havertys|havertys
+La-Z-Boy|la z boy|lazboy
+Bassett Furniture|bassett furniture
+Ethan Allen|ethan allen
+Raymour & Flanigan|raymour flanigan
+Bob's Discount Furniture|bobs discount furniture|bobs furniture
+Value City Furniture|value city furniture
+American Freight|american freight
+Living Spaces|living spaces
+Arhaus|arhaus
+Room & Board|room board|room and board
+Article Furniture|article com
+Burrow Furniture|burrow com
+Joybird|joybird
+Lovesac|lovesac
+Mattress Firm|mattress firm
+Sleep Number|sleep number|sleepnumber
+Casper|casper sleep|casper
+Purple Mattress|purple innovation|purple mattress
+Tempur-Pedic|tempur pedic|tempurpedic
+Saatva|saatva
+Tuft & Needle|tuft needle
+Nectar Sleep|nectar sleep
+Avocado Mattress|avocado green
+Brooklinen|brooklinen
+Parachute Home|parachute home
+Boll & Branch|boll branch
+Ballard Designs|ballard designs
+Frontgate|frontgate
+Grandin Road|grandin road
+Garnet Hill|garnet hill
+Lamps Plus|lamps plus
+Rejuvenation|rejuvenation
+Serena & Lily|serena lily
+Joss & Main|joss main
+AllModern|allmodern
+Birch Lane|birch lane
+Perigold|perigold
+Sears|sears|sears com
+Sears Hometown
+Appliance Store|appliance
+AJ Madison|ajmadison|aj madison
+Abt Electronics|abt electronics|abt com
+P.C. Richard|pc richard
+Conn's|conns
+Aaron's|aarons
+Rent-A-Center|rent a center
+Kitchen Collection
+Le Creuset|le creuset
+Cuisinart
+KitchenAid|kitchenaid
+Vitamix|vitamix
+Dyson|dyson
+iRobot|irobot
+Shark Ninja|sharkninja|shark ninja|ninja kitchen
+Weber Grills|weber grills|weber com
+Traeger|traeger
+Big Green Egg
+Solo Stove|solo stove
+Yeti|yeti coolers|yeti com
+Pike Nurseries|pike nurseries
+Merrifield Garden Center|merrifield garden
+Sneed's Nursery|sneeds nursery
+Strange's|stranges florist|stranges garden
+Garden Center|garden center|nursery
+Gardener's Supply|gardeners supply
+Burpee|burpee
+Jackson & Perkins|jackson perkins
+Proven Winners
+Smith & Hawken
+
+## Housing / Maintenance
+Terminix|terminix
+Orkin|orkin
+Truly Nolen|truly nolen
+Aptive|aptive environmental
+Mosquito Joe|mosquito joe
+Mosquito Squad|mosquito squad
+TruGreen|trugreen
+Lawn Doctor|lawn doctor
+Weed Man|weed man
+Davey Tree|davey tree
+Bartlett Tree|bartlett tree
+SavATree|savatree
+Roto-Rooter|roto rooter|rotorooter
+Mr. Rooter|mr rooter
+Mr. Handyman|mr handyman
+Mr. Electric|mr electric
+Mr. Appliance|mr appliance
+Benjamin Franklin Plumbing|benjamin franklin plumbing
+One Hour Heating|one hour heating|one hour air
+ARS Rescue Rooter|ars rescue rooter|ars service
+Service Experts|service experts
+Michael & Son|michael son services|michael and son
+Hurley Group
+Molly Maid|molly maid
+Merry Maids|merry maids
+The Maids|the maids
+Two Maids|two maids
+Handy.com|handy com|handy technologies
+Angi|angi|angies list|homeadvisor|angi services
+Thumbtack|thumbtack
+TaskRabbit|taskrabbit
+ServiceMaster|servicemaster
+Stanley Steemer|stanley steemer
+Chem-Dry|chem dry|chemdry
+Servpro|servpro
+Rainbow International
+Window Nation|window nation
+Renewal by Andersen|renewal by andersen
+Andersen Windows|andersen windows
+Pella|pella windows
+Bath Fitter|bath fitter
+Re-Bath|re bath
+Leaf Filter|leaffilter|leaf filter
+Gutter Helmet|gutter helmet
+Sears Home Services|sears home services
+American Home Shield|american home shield|ahs
+Choice Home Warranty|choice home warranty
+First American Home Warranty|first american home warranty
+HomeServe|homeserve
+Frontdoor|frontdoor
+Generac|generac
+Culligan|culligan
+Kinetico|kinetico
+RainSoft|rainsoft
+Water Heater
+HVAC|hvac|heating and air|heating air|heating cooling
+Plumbing|plumbing|plumber
+Electrician|electrician
+Roofing|roofing|roofer
+Locksmith|locksmith
+Pool Service|pool service|leslies pool|leslie s pool|leslies
+Chimney|chimney
+Pest Control|pest control|exterminating|exterminator
+Lawn Care|lawn care|lawn service|landscaping|landscape
+Tree Service|tree service
+Septic|septic
+Home Inspection|home inspection
+Storage|public storage|extra space storage|cubesmart|life storage|uhaul storage
+U-Haul|u haul|uhaul
+Penske Truck Rental|penske truck
+Budget Truck|budget truck
+PODS|pods moving|pods enterprises
+Two Men and a Truck|two men and a truck
+HOA|hoa|homeowners association|community association|property owners assoc
+
+## Health / Pharmacy
+CVS Pharmacy|cvs|cvs pharmacy|cvs pharm|cvs com|cvs caremark
+Walgreens|walgreens|walgreen
+Rite Aid|rite aid|riteaid
+Duane Reade|duane reade
+Kroger Pharmacy|kroger pharmacy
+Publix Pharmacy|publix pharmacy
+Giant Pharmacy|giant pharmacy
+Harris Teeter Pharmacy|harris teeter pharmacy
+Wegmans Pharmacy|wegmans pharmacy
+Safeway Pharmacy|safeway pharmacy
+Walmart Pharmacy|walmart pharmacy|wal mart pharmacy
+Target Pharmacy|target pharmacy
+Sam's Club Pharmacy|sams club pharmacy|sams pharmacy
+Costco Pharmacy|costco pharmacy
+Express Scripts|express scripts|esi mail pharmacy
+OptumRx|optum rx|optumrx|optum pharmacy
+Caremark|caremark
+Humana Pharmacy|humana pharmacy|centerwell pharmacy
+Amazon Pharmacy|amazon pharmacy|pillpack
+Mark Cuban Cost Plus|cost plus drugs|costplus drugs|mark cuban cost plus
+GoodRx|goodrx
+Capsule Pharmacy|capsule pharmacy
+Alto Pharmacy|alto pharmacy
+Hims|hims com|forhims
+Hers|forhers
+Ro Health|roman health
+Nurx|nurx
+Health Mart|health mart
+Good Neighbor Pharmacy|good neighbor pharmacy
+Medicine Shoppe|medicine shoppe
+Bartell Drugs|bartell drugs
+Navarro|navarro discount
+Fruth Pharmacy
+Thrifty White|thrifty white
+Vitamin Shoppe|vitamin shoppe
+GNC|gnc
+Vitacost|vitacost
+iHerb|iherb
+1-800 Contacts|1 800 contacts|1800contacts
+Warby Parker|warby parker
+LensCrafters|lenscrafters
+Pearle Vision|pearle vision
+Visionworks|visionworks
+America's Best Contacts|americas best contacts
+Eyemart Express|eyemart
+MyEyeDr|myeyedr|my eye dr
+Costco Optical|costco optical
+Zenni Optical|zenni
+Glasses USA|glassesusa
+Contacts Direct
+Miracle-Ear|miracle ear
+HearUSA|hear usa|hearusa
+Beltone|beltone
+Costco Hearing|costco hearing
+
+## Health / Medical
+Quest Diagnostics|quest diagnostics|questdiagnostics
+LabCorp|labcorp|laboratory corp
+Sentara|sentara
+Bon Secours|bon secours
+VCU Health|vcu health|vcuhs|vcu medical
+HCA|hca|hca virginia|henrico doctors|chippenham|johnston willis
+Inova|inova
+UVA Health|uva health|uva medical
+Carilion|carilion
+Riverside Health|riverside health|riverside medical
+Novant Health|novant
+Atrium Health|atrium health
+Duke Health|duke health|duke university health
+UNC Health|unc health
+Johns Hopkins|johns hopkins|jhhs
+MedStar|medstar
+Kaiser Permanente|kaiser permanente|kaiser
+Mayo Clinic|mayo clinic
+Cleveland Clinic|cleveland clinic
+Patient First|patient first
+Velocity Urgent Care|velocity urgent
+Better Med|bettermed
+MedExpress|medexpress
+CareNow|carenow
+CityMD|citymd
+GoHealth Urgent Care|gohealth
+Concentra|concentra
+MinuteClinic|minuteclinic|minute clinic
+Walgreens Healthcare Clinic
+One Medical|one medical|1life healthcare
+Teladoc|teladoc
+MDLIVE|mdlive
+Amwell|amwell|american well
+Doctor On Demand|doctor on demand
+Virginia Physicians|virginia physicians|vpi
+Commonwealth Primary Care
+Virginia Cancer Institute
+Virginia Urology|virginia urology
+Virginia Eye Institute|virginia eye institute
+Virginia Women's Center|virginia womens center
+OrthoVirginia|orthovirginia|ortho virginia
+Tuckahoe Orthopaedics|tuckahoe ortho
+Virginia Hospital Center
+Aspen Dental|aspen dental
+Heartland Dental|heartland dental
+Western Dental|western dental
+Bright Now Dental|bright now dental
+Coast Dental|coast dental
+Comfort Dental|comfort dental
+Kool Smiles
+Smile Direct Club|smiledirectclub|smile direct
+Invisalign|invisalign
+Dental|dental|dentist|dds|orthodontics|endodontics|periodontics|family dentistry
+Pediatric|pediatric|pediatrics
+Family Medicine|family medicine|family practice
+Internal Medicine|internal medicine
+Dermatology|dermatology|dermatologist
+Cardiology|cardiology|cardiovascular
+Orthopedic|orthopedic|orthopaedic
+Physical Therapy|physical therapy|physiotherapy|pt solutions|athletico|ati physical therapy|benchmark physical|bon secours pt
+Chiropractic|chiropractic|chiropractor
+Optometry|optometry|optometrist|eye care|eyecare
+Radiology|radiology|imaging center
+Anesthesia|anesthesia|anesthesiology
+Hospital|hospital|medical center|med ctr
+Urgent Care|urgent care
+Ambulance|ambulance|ems billing
+Labcorp Billing
+Quest Billing
+Hospital Billing
+Medical Billing|medical billing|patient pay|patientpay|instamed
+Pay My Doctor|paymydoctor
+Change Healthcare|change healthcare
+Zocdoc|zocdoc
+Banfield Pet Hospital|banfield
+VCA Animal Hospital|vca animal|vca hospital
+BluePearl|bluepearl
+Thrive Pet Healthcare
+Veterinary|veterinary|animal hospital|animal clinic|pet hospital
+Petco Vetco|vetco
+Trupanion|trupanion
+Healthy Paws|healthy paws
+Nationwide Pet|nationwide pet
+Embrace Pet Insurance|embrace pet
+Lemonade Pet
+Pets Best|pets best
+ASPCA Pet Insurance|aspca pet
+
+## Health / Health insurance
+Medicare|medicare|cms medicare|medicare premium|cms prem
+Anthem|anthem|anthem blue cross|anthem bc
+Blue Cross Blue Shield|blue cross|bcbs|carefirst
+UnitedHealthcare|unitedhealthcare|united healthcare|uhc
+AARP Medicare Supplement|aarp medicare|aarp health|aarp supplemental
+Aetna|aetna
+Cigna|cigna
+Humana|humana
+Kaiser Health Plan
+Mutual of Omaha|mutual of omaha
+Optima Health|optima health
+Sentara Health Plans|sentara health plan
+CareFirst|carefirst
+Highmark|highmark
+Independence Blue Cross|independence blue cross|ibx
+Premera|premera
+Regence|regence
+Molina|molina
+Centene|centene|ambetter
+Oscar Health|oscar health|hioscar
+WellCare|wellcare
+Delta Dental|delta dental
+MetLife Dental|metlife dental
+Guardian Dental|guardian dental
+VSP|vsp vision|vsp
+EyeMed|eyemed
+SilverScript|silverscript
+Elixir
+Express Scripts Medicare
+Medicare Part D|part d
+GoHealth Insurance
+eHealth|ehealth
+SelectQuote|selectquote
+Medicare.gov
+
+## Personal care
+Great Clips|great clips
+Supercuts|supercuts
+Sport Clips|sport clips
+Fantastic Sams|fantastic sams
+Cost Cutters|cost cutters
+SmartStyle|smartstyle
+Regis Salon|regis salon
+Hair Cuttery|hair cuttery
+Floyd's 99 Barbershop|floyds 99|floyds barbershop
+Barber|barber|barbershop
+Salon|salon
+Ulta Beauty|ulta|ulta beauty|ulta com
+Sephora|sephora
+Sally Beauty|sally beauty
+Bluemercury|bluemercury
+MAC Cosmetics|mac cosmetics
+Lush|lush cosmetics
+The Body Shop|the body shop
+Massage Envy|massage envy
+Hand & Stone|hand stone|hand and stone
+Elements Massage|elements massage
+Massage Heights|massage heights
+European Wax Center|european wax center
+Waxing the City|waxing the city
+Drybar|drybar
+Nail|nail salon|nails|nail spa
+Spa|day spa|spa
+Planet Fitness|planet fitness|pf club|planet fit
+LA Fitness|la fitness|lafitness
+24 Hour Fitness|24 hour fitness
+Anytime Fitness|anytime fitness
+Gold's Gym|golds gym
+Crunch Fitness|crunch fitness
+Lifetime Fitness|life time fitness|lifetime fitness|life time
+Orangetheory|orangetheory|orange theory
+F45|f45 training
+Pure Barre|pure barre
+CorePower Yoga|corepower yoga|corepower
+YMCA|ymca|the y
+Snap Fitness|snap fitness
+Equinox|equinox
+Retro Fitness|retro fitness
+Club Pilates|club pilates
+Solidcore|solidcore
+SoulCycle|soulcycle
+Cyclebar|cyclebar
+Title Boxing|title boxing
+Gym|gym|fitness
+Manscaped|manscaped
+Function of Beauty
+Proactiv|proactiv
+Curology|curology
+Kiehl's|kiehls
+Clinique|clinique
+Estee Lauder|estee lauder
+
+## Insurance
+GEICO|geico
+State Farm|state farm
+Allstate|allstate
+Progressive|progressive|progressive ins
+USAA|usaa|usaa p c|usaa insurance
+Liberty Mutual|liberty mutual
+Nationwide|nationwide insurance|nationwide mutual|nationwide
+Farmers Insurance|farmers insurance|farmers ins
+Travelers|travelers insurance|travelers
+American Family|american family ins|amfam
+Erie Insurance|erie insurance|erie ins
+The Hartford|the hartford|hartford insurance
+Chubb|chubb
+Auto-Owners Insurance|auto owners
+Safeco|safeco
+MetLife|metlife
+Esurance|esurance
+Root Insurance|root insurance
+Lemonade|lemonade insurance|lemonade inc
+Hippo Insurance|hippo insurance
+Kin Insurance|kin insurance
+Mercury Insurance|mercury insurance
+Plymouth Rock|plymouth rock
+Amica|amica mutual|amica
+Country Financial|country financial
+Shelter Insurance|shelter insurance
+Farm Bureau|farm bureau|virginia farm bureau
+Kemper|kemper
+Dairyland|dairyland
+The General|the general insurance
+Bristol West
+Hagerty|hagerty
+Grundy|grundy insurance
+New York Life|new york life
+MassMutual|massmutual|mass mutual
+Prudential|prudential
+John Hancock|john hancock
+Lincoln Financial|lincoln financial|lincoln national
+Transamerica|transamerica
+Pacific Life|pacific life
+Principal Financial|principal financial|principal life
+Guardian Life|guardian life
+Primerica|primerica
+Banner Life|banner life
+Protective Life|protective life
+Brighthouse|brighthouse
+Genworth|genworth
+Penn Mutual|penn mutual
+Ohio National|ohio national
+Lincoln Heritage
+Colonial Penn|colonial penn
+Globe Life|globe life
+Aflac|aflac
+Unum|unum
+Long-Term Care|long term care|ltc insurance
+Assurant|assurant
+Asurion|asurion
+SquareTrade|squaretrade
+Allianz Travel|allianz travel|allianz global
+Travel Guard|travel guard
+Seven Corners|seven corners
+Insurance|insurance|ins prem|insur
+
+## Travel
+American Airlines|american airlines|american air|aa com
+Delta Air Lines|delta air|delta airlines|delta com
+United Airlines|united airlines|united air|united com
+Southwest Airlines|southwest airlines|southwest air|southwes|swa
+JetBlue|jetblue|jet blue
+Alaska Airlines|alaska airlines|alaska air
+Spirit Airlines|spirit airlines|spirit air
+Frontier Airlines|frontier airlines|frontier air|flyfrontier
+Allegiant|allegiant air|allegiant
+Sun Country|sun country
+Hawaiian Airlines|hawaiian airlines|hawaiian air
+Breeze Airways|breeze airways|breeze air
+Avelo Airlines|avelo
+Air Canada|air canada
+British Airways|british airways|british a
+Lufthansa|lufthansa
+Air France|air france
+KLM|klm
+Aer Lingus|aer lingus
+Iberia|iberia
+Icelandair|icelandair
+Virgin Atlantic|virgin atlantic
+Emirates|emirates
+Qatar Airways|qatar airways
+Turkish Airlines|turkish airlines|thy
+Singapore Airlines|singapore airlines
+Cathay Pacific|cathay pacific
+Japan Airlines|japan airlines|jal
+ANA|all nippon
+Qantas|qantas
+Air New Zealand|air new zealand
+Copa Airlines|copa airlines
+Aeromexico|aeromexico
+LATAM|latam
+Avianca|avianca
+WestJet|westjet
+Porter Airlines|porter airlines
+TAP Portugal|tap air portugal|tap portugal
+Swiss International|swiss intl|swiss air
+Austrian Airlines|austrian airlines
+SAS|scandinavian airlines
+Finnair|finnair
+ITA Airways|ita airways
+Etihad|etihad
+Norse Atlantic|norse atlantic
+Ryanair|ryanair
+easyJet|easyjet
+Wizz Air|wizz air
+Marriott|marriott|courtyard|residence inn|fairfield inn|springhill suites|towneplace|ritz carlton|westin|sheraton|w hotels|st regis|aloft|four points|le meridien|renaissance hotel|ac hotels|moxy|delta hotels|autograph collection|marriott bonvoy
+Hilton|hilton|hampton inn|hampton by hilton|doubletree|embassy suites|homewood suites|home2 suites|hilton garden|conrad|waldorf astoria|curio collection|tapestry collection|tru by hilton|canopy by hilton
+Hyatt|hyatt|hyatt place|hyatt house|hyatt regency|grand hyatt|park hyatt|andaz|thompson hotels
+IHG|ihg|holiday inn|holiday inn express|crowne plaza|intercontinental|kimpton|staybridge|candlewood|avid hotel|even hotels|hotel indigo
+Wyndham|wyndham|days inn|super 8|ramada|la quinta|baymont|microtel|howard johnson|travelodge|wingate|hawthorn suites|tryp
+Choice Hotels|choice hotels|comfort inn|comfort suites|quality inn|sleep inn|clarion|econo lodge|rodeway inn|mainstay suites|suburban studios|cambria hotel|ascend collection
+Best Western|best western
+Radisson|radisson|country inn suites|park plaza
+Motel 6|motel 6
+Red Roof Inn|red roof
+Extended Stay America|extended stay america|extended stay
+Drury Inn|drury inn|drury hotels
+Omni Hotels|omni hotels|omni hotel
+Loews Hotels|loews hotel
+Fairmont|fairmont
+Four Seasons|four seasons
+Sonesta|sonesta
+Graduate Hotels|graduate hotel
+Kimpton Hotel
+The Jefferson Hotel|jefferson hotel
+The Greenbrier|greenbrier
+The Homestead|omni homestead
+Kingsmill Resort|kingsmill
+Great Wolf Lodge Travel
+Wintergreen Resort|wintergreen resort|wintergreen
+Massanutten|massanutten
+Airbnb|airbnb|air bnb
+Vrbo|vrbo|homeaway
+Booking.com|booking com|bkg booking
+Expedia|expedia|expedia com
+Hotels.com|hotels com
+Priceline|priceline
+Kayak|kayak
+Orbitz|orbitz
+Travelocity|travelocity
+Hotwire|hotwire
+Trip.com|trip com
+Agoda|agoda
+CheapOair|cheapoair
+Hopper|hopper
+Costco Travel|costco travel
+AAA Travel|aaa travel
+Chase Travel|chase travel|chase ultimate rewards travel
+Capital One Travel|capital one travel
+Amex Travel|amex travel|american express travel
+Viking River Cruises|viking cruises|viking river|viking ocean
+Royal Caribbean|royal caribbean
+Carnival Cruise|carnival cruise|carnival corp
+Norwegian Cruise Line|norwegian cruise|ncl
+Celebrity Cruises|celebrity cruises
+Princess Cruises|princess cruises
+Holland America|holland america
+Disney Cruise Line|disney cruise
+MSC Cruises|msc cruises
+Cunard|cunard
+Oceania Cruises|oceania cruises
+Regent Seven Seas|regent seven seas
+Silversea|silversea
+Windstar|windstar
+American Cruise Lines|american cruise lines
+Road Scholar|road scholar
+Tauck|tauck
+Overseas Adventure Travel|overseas adventure travel|oat travel|grand circle
+Gate 1 Travel|gate 1 travel
+Globus|globus
+Collette|collette
+Rick Steves|rick steves
+G Adventures|g adventures
+Intrepid Travel|intrepid travel
+Hertz|hertz
+Avis|avis rent|avis budget|avis
+Budget Rent A Car|budget rent a car|budget car|budget rac
+Enterprise|enterprise rent|enterprise rac|enterprise holdings
+National Car Rental|national car rental|national car
+Alamo|alamo rent|alamo car
+Thrifty|thrifty car
+Dollar Rent A Car|dollar rent a car|dollar rac
+Sixt|sixt
+Fox Rent A Car|fox rent a car
+Payless Car Rental|payless car
+Silvercar
+TSA PreCheck|tsa precheck|tsa pre|idemia
+CLEAR|clear secure|clearme|clear me
+Global Entry|global entry|cbp
+Passport|passport services|us passport|travel state gov
+Priority Pass|priority pass
+Admirals Club|admirals club
+Delta Sky Club|sky club
+United Club|united club
+Centurion Lounge|centurion lounge
+Duty Free|duty free|dfs duty free
+Hudson News|hudson news|hudson group
+InMotion|inmotion entertainment
+Gogo Inflight|gogo inflight|gogoair|gogo
+Viasat Inflight
+Panasonic Avionics
+Airport|airport
+Rental Car|rental car
+Hotel|hotel|inn and suites|resort
+Cruise|cruise
+
+## Taxes
+IRS|irs usataxpymt|irs treas|irs tax|us treasury tax|eftps|irs pmt|internal revenue
+Virginia Department of Taxation|va dept taxation|va tax|virginia tax|commonwealth of virginia tax|vatax
+Henrico County Tax|henrico county tax|henrico co tax|henrico property tax|henrico treasurer|county of henrico
+Chesterfield County Tax|chesterfield county tax|chesterfield treasurer
+City of Richmond Tax|city of richmond tax|richmond treasurer
+Fairfax County Tax|fairfax county tax|fairfax tax
+Loudoun County Tax|loudoun county tax
+Arlington County Tax|arlington county tax
+Hanover County Tax|hanover county tax|hanover treasurer
+Goochland County Tax|goochland county tax
+County Treasurer|county treasurer|treasurer of
+Property Tax|property tax|real estate tax|personal property tax
+Official Payments|official payments|officialpayments
+ACI Payments|aci payments|aci pay
+Pay1040|pay1040
+Link2Gov|link2gov
+Govolution|govolution
+PayIt|payit
+Value Payment Systems|value payment|vps tax
+
+## Fees and charges
+Foreign Transaction Fee|foreign transaction fee|foreign trans fee|intl transaction fee|international transaction fee
+Late Fee|late fee|late payment fee|late charge
+Overdraft Fee|overdraft|nsf fee|insufficient funds|returned item fee
+ATM Fee|atm fee|non bank atm|atm surcharge|atm withdrawal fee
+Monthly Service Fee|monthly service fee|maintenance fee|service charge|monthly fee
+Annual Fee|annual fee|membership fee
+Wire Fee|wire fee|wire transfer fee|outgoing wire
+Interest Charge|interest charge|purchase interest|finance charge|interest charged
+Cash Advance Fee|cash advance fee
+Balance Transfer Fee|balance transfer fee
+Stop Payment Fee|stop payment
+Paper Statement Fee|paper statement
+Check Order|check order|deluxe check|harland clarke|checks unlimited|bradford exchange checks
+Safe Deposit Box|safe deposit box|safe dep box
+Advisory Fee|advisory fee|management fee|account fee
+Notary|notary
+Convenience Fee|convenience fee|service fee
+Venmo Fee|venmo fee
+Zelle Fee
+Coinstar|coinstar
+
+## Gifts and donations
+American Red Cross|american red cross|redcross|red cross
+Salvation Army Donation|salvation army donation
+United Way|united way
+Habitat for Humanity|habitat for humanity|habitat restore|habitat humanity
+St. Jude|st jude|stjude|alsac
+Doctors Without Borders|doctors without borders|msf usa
+UNICEF|unicef
+World Wildlife Fund|world wildlife|wwf
+Nature Conservancy|nature conservancy|tnc
+Sierra Club|sierra club
+ASPCA|aspca
+Humane Society|humane society|hsus
+SPCA|spca|richmond spca
+Wounded Warrior Project|wounded warrior
+Feeding America|feeding america
+Feed More|feed more|feedmore
+Food Bank|food bank|foodbank
+Goodwill Donation|goodwill donation
+Make-A-Wish|make a wish
+Smile Train|smile train
+Operation Smile|operation smile
+Samaritan's Purse|samaritans purse
+Compassion International|compassion international
+World Vision|world vision
+Catholic Charities|catholic charities
+Lutheran Services
+Episcopal Relief
+Mercy Corps|mercy corps
+Oxfam|oxfam
+Heifer International|heifer international|heifer
+charity: water|charity water
+GiveDirectly|givedirectly
+Kiva|kiva
+GoFundMe|gofundme|go fund me
+Fidelity Charitable|fidelity charitable
+Schwab Charitable|schwab charitable
+Vanguard Charitable|vanguard charitable
+Network for Good|network for good
+Benevity|benevity
+PayPal Giving Fund|paypal giving
+Blackbaud|blackbaud
+Donorbox|donorbox
+Givebutter|givebutter
+Classy.org|classy org
+Tithe.ly|tithely|tithe ly
+Pushpay|pushpay
+Planning Center Giving|planning center
+Vanco|vanco
+Church|church|parish|ministries|ministry|cathedral|chapel|synagogue|temple|mosque
+NPR|npr|national public radio
+PBS|pbs
+VPM|vpm|virginia public media|wcve
+WETA|weta
+Wikipedia|wikimedia|wikipedia
+Public Radio
+Alumni Association|alumni association|alumni
+Donation|donation|donate
+1-800-Flowers|1 800 flowers|1800flowers
+FTD|ftd
+ProFlowers|proflowers
+Teleflora|teleflora
+Harry & David|harry david|harry and david
+Omaha Steaks|omaha steaks
+Hickory Farms|hickory farms
+Shari's Berries|sharis berries
+Cheryl's Cookies|cheryls cookies
+Florist|florist|flowers
+Gift Card|gift card|giftcard
+
+## Education
+Coursera|coursera
+Udemy|udemy
+edX|edx
+LinkedIn Learning|linkedin learning
+Skillshare|skillshare
+Khan Academy|khan academy
+Rosetta Stone Education
+Great Courses|great courses|wondrium|the teaching company
+MasterClass Education
+Brilliant|brilliant org
+Codecademy|codecademy
+Pluralsight|pluralsight
+College Board|college board|collegeboard
+Sallie Mae|sallie mae
+Navient|navient
+Nelnet|nelnet
+Great Lakes Educational|great lakes educational
+MOHELA|mohela
+Aidvantage|aidvantage
+EdFinancial|edfinancial
+FedLoan|fedloan
+Sylvan Learning|sylvan learning
+Kumon|kumon
+Mathnasium|mathnasium
+Huntington Learning|huntington learning
+Tuition|tuition
+Library|library
+Bookstore|bookstore
+J. Sargeant Reynolds|reynolds community college|jsrcc
+VCU|vcu|virginia commonwealth university
+University of Richmond|university of richmond|univ of richmond
+University of Virginia|university of virginia|uva
+Virginia Tech|virginia tech|vt bursar
+James Madison University|james madison university|jmu
+William & Mary|william mary|college of william
+Osher Lifelong Learning|osher lifelong|olli
+
+## Other expenses
+Lottery|lottery|va lottery|virginia lottery
+Casino|casino|mgm|caesars|rivers casino|resorts world|horseshoe|hard rock casino
+DraftKings|draftkings
+FanDuel|fanduel
+BetMGM|betmgm
+Caesars Sportsbook|caesars sportsbook
+ESPN Bet|espn bet
+Vending|vending|canteen|usconnect|cantaloupe|usa technologies
+Laundry|laundry|laundromat|coinmach|csc serviceworks

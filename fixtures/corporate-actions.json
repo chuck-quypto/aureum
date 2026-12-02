@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "source_namespace": "synthetic-actions",
+  "batch_id": "split-transfer-1",
+  "events": [
+    {"id":"split-a","revision":1,"as_of":"2026-10-12","reason":"Synthetic two-for-one split, exact units and unchanged basis","details":{"kind":"split","receipt_id":"1","security_id":"synthetic:fund-a","numerator":"2","denominator":"1"}},
+    {"id":"transfer-a","revision":1,"as_of":"2026-10-13","reason":"Explicit matched noncash holding transfer; receiving lot is reserved, not a second opening holding","details":{"kind":"transfer","from":{"receipt_id":"1","lot_id":"opening-a"},"to":{"receipt_id":"2","lot_id":"received-a"},"quantity":"0.6"}},
+    {"id":"alias-a","revision":1,"as_of":"2026-10-14","reason":"Display label on stable security identity; never a security merge","details":{"kind":"alias","receipt_id":"1","security_id":"synthetic:fund-a","alias":"Synthetic split fund"}}
+  ]
+}

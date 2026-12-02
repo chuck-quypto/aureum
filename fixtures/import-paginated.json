@@ -1,0 +1,33 @@
+{
+  "schema_version": 2,
+  "source_namespace": "synthetic-pagination",
+  "batch_id": "bank-card-october-1",
+  "capabilities": {"accounts":"supported","balances":"unknown","transactions":"supported","holdings":"unknown","prices":"unknown","investment_activity":"unknown","lots":"unknown","pagination":"supported","revisions":"unknown","removals":"unknown","freshness":"unknown"},
+  "dataset": "transactions",
+  "accounts": [{"id":"bank","name":"Synthetic checking","nature":"cash"},{"id":"card","name":"Synthetic card","nature":"credit"}],
+  "requested": {"start":"2026-10-01","end":"2026-10-31"},
+  "observed": {"start":"2026-10-02","end":"2026-10-04"},
+  "collected_at": "2026-10-25T15:00:00Z",
+  "source_as_of": null,
+  "row_count": 4,
+  "page_count": 2,
+  "complete": true,
+  "terminal_cursor": null,
+  "pagination": {
+    "pages": [
+      {"cursor":null,"next_cursor":"synthetic-next","row_count":2,"sha256":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"},
+      {"cursor":"synthetic-next","next_cursor":null,"row_count":2,"sha256":"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"}
+    ],
+    "verification": [
+      {"cursor":null,"next_cursor":"synthetic-next","row_count":2,"sha256":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"},
+      {"cursor":"synthetic-next","next_cursor":null,"row_count":2,"sha256":"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"}
+    ]
+  },
+  "limitations": "Synthetic source contract, not a live Finance capture. Two matching complete sweeps detect observed drift, not an atomic provider snapshot. Bank activity is signed cash effect; positive card activity increases the amount owed, negative decreases it. Explicit posted replacement only; freshness remains unknown.",
+  "rows": [
+    {"id":"income","account_id":"bank","as_of":"2026-10-02","currency":"USD","amount":"1000.01","native_text":"Synthetic income","revision":1,"state":"posted"},
+    {"id":"pending","account_id":"card","as_of":"2026-10-03","currency":"USD","amount":"25.50","native_text":"Synthetic card authorization","revision":1,"state":"pending"},
+    {"id":"purchase","account_id":"bank","as_of":"2026-10-03","currency":"USD","amount":"-19.99","native_text":"Synthetic purchase","revision":1,"state":"posted"},
+    {"id":"posted","account_id":"card","as_of":"2026-10-04","currency":"USD","amount":"25.50","native_text":"Synthetic settled card purchase","revision":1,"state":"posted","replaces":"pending"}
+  ]
+}
