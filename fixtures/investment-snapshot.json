@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "source_namespace": "synthetic-investments",
+  "batch_id": "fund-october-25",
+  "source_account_id": "fund",
+  "as_of": "2026-10-25",
+  "currency": "USD",
+  "complete": true,
+  "limitations": "Synthetic declared position snapshot. Price is from the preceding day; no lots or freshness claim. Cash is a component, not an additional household account.",
+  "securities": [{"id":"synthetic:fund-a","name":"Synthetic fund A","ticker":"SYN"}],
+  "holdings": [{"security_id":"synthetic:fund-a","quantity":"2.5"}],
+  "prices": [{"security_id":"synthetic:fund-a","as_of":"2026-10-24","price":"12.3456"}],
+  "cash": "10.14"
+}

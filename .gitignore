@@ -1,0 +1,35 @@
+# Local tooling and sensitive material
+/.agents/
+/.aws/
+/.codex/
+/.local/
+/.private/
+/.scratch/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Financial stores and exports
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.sqlite3-*
+*.ofx
+*.qfx
+*.qif
+
+# Generated build and review output
+/target/
+**/node_modules/
+**/dist/
+**/target/
+/.lavish/*.png
+.DS_Store
+Thumbs.db
+/src-tauri/gen/

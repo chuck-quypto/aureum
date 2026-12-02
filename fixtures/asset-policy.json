@@ -1,0 +1,16 @@
+{
+  "note": "Synthetic household allocation comparison; no trading instructions",
+  "classes": [
+    {"id": "equity", "name": "Equity"},
+    {"id": "bonds", "name": "Bonds"}
+  ],
+  "mappings": [
+    {"security_id": "synthetic:fund-a", "class_id": "equity", "reason": "Synthetic fund mandate"}
+  ],
+  "overrides": [],
+  "targets": [
+    {"class_id": "equity", "percent": "60.00"},
+    {"class_id": "bonds", "percent": "30.00"},
+    {"class_id": "cash", "percent": "10.00"}
+  ]
+}

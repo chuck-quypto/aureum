@@ -1,0 +1,27 @@
+{
+  "schema_version": 2,
+  "source_namespace": "synthetic-pagination",
+  "batch_id": "household-movements-1",
+  "capabilities": {"accounts":"supported","balances":"unknown","transactions":"supported","holdings":"unknown","prices":"unknown","investment_activity":"unknown","lots":"unknown","pagination":"supported","revisions":"supported","removals":"unknown","freshness":"unknown"},
+  "dataset": "transactions",
+  "accounts": [{"id":"bank","name":"Synthetic checking","nature":"cash"},{"id":"card","name":"Synthetic card","nature":"credit"},{"id":"fund","name":"Synthetic fund","nature":"investment"}],
+  "requested": {"start":"2026-10-05","end":"2026-10-05"},
+  "observed": {"start":"2026-10-05","end":"2026-10-05"},
+  "collected_at": "2026-10-25T18:00:00Z",
+  "source_as_of": null,
+  "row_count": 8,
+  "page_count": 1,
+  "complete": true,
+  "terminal_cursor": null,
+  "limitations": "Synthetic transfer, card-payment and refund facts only. Match explicitly after reviewing; no live source, complete history or established freshness.",
+  "rows": [
+    {"id":"move-out","account_id":"bank","as_of":"2026-10-05","currency":"USD","amount":"-100.00","native_text":"Synthetic fund contribution out","revision":1,"state":"posted"},
+    {"id":"move-in","account_id":"fund","as_of":"2026-10-05","currency":"USD","amount":"100.00","native_text":"Synthetic fund contribution in","revision":1,"state":"posted"},
+    {"id":"card-payment-out","account_id":"bank","as_of":"2026-10-05","currency":"USD","amount":"-50.00","native_text":"Synthetic card payment from bank","revision":1,"state":"posted"},
+    {"id":"card-payment-in","account_id":"card","as_of":"2026-10-05","currency":"USD","amount":"-50.00","native_text":"Synthetic card debt reduction","revision":1,"state":"posted"},
+    {"id":"linked-purchase","account_id":"bank","as_of":"2026-10-05","currency":"USD","amount":"-12.34","native_text":"Synthetic purchase for refund","revision":1,"state":"posted"},
+    {"id":"linked-refund","account_id":"bank","as_of":"2026-10-05","currency":"USD","amount":"2.34","native_text":"Synthetic partial refund","revision":1,"state":"posted"},
+    {"id":"unknown-refund","account_id":"bank","as_of":"2026-10-05","currency":"USD","amount":"3.00","native_text":"Synthetic refund original unknown","revision":1,"state":"posted"},
+    {"id":"ambiguous-inflow","account_id":"bank","as_of":"2026-10-05","currency":"USD","amount":"100.00","native_text":"Synthetic ambiguous inflow <b>literal</b>","revision":1,"state":"posted"}
+  ]
+}

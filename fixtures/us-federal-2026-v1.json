@@ -1,0 +1,68 @@
+{
+  "version": "us-federal-2026-v1",
+  "tax_year": 2026,
+  "verified_on": "2026-10-26",
+  "ordinary_rates": [
+    10,
+    12,
+    22,
+    24,
+    32,
+    35,
+    37
+  ],
+  "capital_loss_limit": 3000,
+  "senior_maximum": 6000,
+  "senior_phaseout_percent": 6,
+  "amt_phaseout_percent": 50,
+  "single": {
+    "standard": 16100,
+    "additional_standard": 2050,
+    "ordinary_thresholds": [
+      12400,
+      50400,
+      105700,
+      201775,
+      256225,
+      640600
+    ],
+    "capital_zero": 49450,
+    "capital_fifteen": 545500,
+    "ss_base": 25000,
+    "ss_upper": 34000,
+    "senior_phaseout": 75000,
+    "charity_limit": 1000,
+    "surtax_threshold": 200000,
+    "amt_exemption": 90100,
+    "amt_phaseout": 500000
+  },
+  "married_filing_jointly": {
+    "standard": 32200,
+    "additional_standard": 1650,
+    "ordinary_thresholds": [
+      24800,
+      100800,
+      211400,
+      403550,
+      512450,
+      768700
+    ],
+    "capital_zero": 98900,
+    "capital_fifteen": 613700,
+    "ss_base": 32000,
+    "ss_upper": 44000,
+    "senior_phaseout": 150000,
+    "charity_limit": 2000,
+    "surtax_threshold": 250000,
+    "amt_exemption": 140200,
+    "amt_phaseout": 1000000
+  },
+  "sources": [
+    "https://www.irs.gov/irb/2025-45_IRB",
+    "https://www.irs.gov/publications/p505",
+    "https://www.irs.gov/faqs/social-security-income/regular-disability-benefits",
+    "https://www.irs.gov/publications/p915",
+    "https://www.irs.gov/instructions/i1040sd",
+    "https://www.irs.gov/pub/irs-pdf/f1040s1a.pdf"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "source_namespace": "synthetic-investments",
+  "batch_id": "fund-activity-october-1",
+  "source_account_id": "fund",
+  "start": "2026-10-01",
+  "end": "2026-10-31",
+  "currency": "USD",
+  "complete": true,
+  "limitations": "Synthetic declared interval; native Finance investment activity and lots are unavailable",
+  "securities": [{"id":"synthetic:fund-a","name":"Synthetic fund A","ticker":"SYN"}],
+  "events": [
+    {"id":"buy-1","as_of":"2026-10-06","native_text":"Synthetic purchase with separate execution fee","details":{"kind":"buy","security_id":"synthetic:fund-a","quantity":"2.5","price":"12.3456","gross":"30.86","fees":"0.14","cash_effect":"-31.00"}},
+    {"id":"sell-1","as_of":"2026-10-07","native_text":"Synthetic partial sale","details":{"kind":"sell","security_id":"synthetic:fund-a","quantity":"1","price":"15","gross":"15.00","fees":"0.25","cash_effect":"14.75"}},
+    {"id":"dividend-1","as_of":"2026-10-08","native_text":"Synthetic cash dividend","details":{"kind":"dividend","security_id":"synthetic:fund-a","gross":"2.00","fees":"0.10","cash_effect":"1.90"}},
+    {"id":"reinvest-1","as_of":"2026-10-09","native_text":"Synthetic explicitly combined dividend and reinvestment","details":{"kind":"reinvestment","trade":{"security_id":"synthetic:fund-a","quantity":"0.1","price":"10","gross":"1.00","fees":"0.00","cash_effect":"0.00"},"dividend":"1.00"}},
+    {"id":"fee-1","as_of":"2026-10-10","native_text":"Synthetic investment account fee","details":{"kind":"fee","fees":"0.50","cash_effect":"-0.50"}},
+    {"id":"transfer-1","as_of":"2026-10-05","native_text":"Synthetic cash movement; counterparty must be reviewed from retained cash activity","details":{"kind":"transfer","cash_effect":"101.00"}}
+  ]
+}

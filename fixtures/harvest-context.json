@@ -1,0 +1,73 @@
+{
+  "lots": {
+    "receipts": [
+      {
+        "id": "1",
+        "account_id": "taxable",
+        "authoritative": true,
+        "batch": {
+          "schema_version": 1,
+          "source_namespace": "synthetic-harvest",
+          "batch_id": "stock-basis-1",
+          "source_account_id": "stock-account",
+          "start": "2026-01-01",
+          "end": "2026-06-16",
+          "currency": "USD",
+          "acquisitions_complete": true,
+          "prior_disposals_complete": true,
+          "transfer_basis_complete": true,
+          "limitations": "Fictional full stock lot; no prior disposals or adjustments, not Finance/broker certification",
+          "lots": [
+            {
+              "id": "stock-opening",
+              "security_id": "synthetic:stock-a",
+              "acquired": "2024-01-02",
+              "quantity": "400",
+              "basis": "10000.00",
+              "basis_origin": "owner",
+              "native_text": "Synthetic reviewed ordinary-purchase stock adjusted basis",
+              "acquisition_event": null
+            }
+          ],
+          "source_allocations": []
+        }
+      }
+    ],
+    "reviews": []
+  },
+  "activity": {
+    "receipts": [
+      {
+        "id": "1",
+        "account_id": "taxable",
+        "authoritative": true,
+        "batch": {
+          "schema_version": 1,
+          "source_namespace": "synthetic-harvest",
+          "batch_id": "stock-activity-1",
+          "source_account_id": "stock-account",
+          "start": "2026-01-01",
+          "end": "2026-06-16",
+          "currency": "USD",
+          "complete": true,
+          "limitations": "Fictional complete no-event interval after residual opening lot; no broker certification",
+          "securities": [
+            {
+              "id": "synthetic:stock-a",
+              "name": "Synthetic ordinary stock A",
+              "ticker": "SYNSTOCK"
+            }
+          ],
+          "events": []
+        }
+      }
+    ],
+    "links": []
+  },
+  "snapshots": [],
+  "actions": {
+    "batches": []
+  },
+  "receipt_id": "1",
+  "as_of": "2026-06-16"
+}

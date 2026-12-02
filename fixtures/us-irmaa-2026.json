@@ -1,0 +1,10 @@
+{
+  "version": "us-irmaa-2026-v1",
+  "premium_year": 2026,
+  "source": "https://www.cms.gov/newsroom/fact-sheets/2026-medicare-parts-b-premiums-deductibles",
+  "note": "Monthly surcharges per person added to the standard Part B premium and the Part D plan premium, by the MAGI of two years earlier. Thresholds are the lower bound of each tier in dollars.",
+  "single_thresholds": [109000, 137000, 171000, 205000, 500000],
+  "joint_thresholds": [218000, 274000, 342000, 410000, 750000],
+  "part_b_monthly_cents": [8120, 20290, 32460, 44630, 48700],
+  "part_d_monthly_cents": [1450, 3750, 6040, 8330, 9100]
+}
