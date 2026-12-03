@@ -11,11 +11,11 @@ tauri-build = { version = "=2.7.4", features = [] }
 [dependencies]
 aureum-core = { path = "../crates/aureum-core" }
 aureum-vault = { path = "../crates/aureum-vault" }
-zeroize = "=1.9.1"
+zeroize = "=1.9.2"
 serde.workspace = true
 serde_json.workspace = true
 getrandom = "=0.4.3"
-ureq = { version = "=3.5.0", default-features = false, features = ["rustls"] }
+ureq = { version = "=3.5.2", default-features = false, features = ["rustls"] }
 tauri = { version = "=2.12.5", features = [] }
 tokio = { version = "=1.54.1", features = ["rt"] }
 
