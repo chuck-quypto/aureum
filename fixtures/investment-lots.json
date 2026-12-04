@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "source_namespace": "synthetic-lots",
+  "batch_id": "fund-lots-october-1",
+  "source_account_id": "fund",
+  "start": "2026-10-01",
+  "end": "2026-10-31",
+  "currency": "USD",
+  "acquisitions_complete": true,
+  "prior_disposals_complete": true,
+  "transfer_basis_complete": true,
+  "limitations": "Synthetic declared lot window. Opening quantities and basis already reflect all earlier disposals. No broker or tax certification; Finance lots remain unavailable.",
+  "lots": [
+    {"id":"opening-a","security_id":"synthetic:fund-a","acquired":"2026-09-01","quantity":"0.9","basis":"9.01","basis_origin":"source","native_text":"Synthetic residual opening lot","acquisition_event":null},
+    {"id":"buy-b","security_id":"synthetic:fund-a","acquired":"2026-10-06","quantity":"2.5","basis":"31.00","basis_origin":"source","native_text":"Synthetic purchased lot including acquisition fee","acquisition_event":{"receipt_id":"1","event_id":"buy-1"}},
+    {"id":"reinvest-c","security_id":"synthetic:fund-a","acquired":"2026-10-09","quantity":"0.1","basis":"1.00","basis_origin":"source","native_text":"Synthetic explicit reinvestment lot","acquisition_event":{"receipt_id":"1","event_id":"reinvest-1"}}
+  ],
+  "source_allocations": [
+    {"event":{"receipt_id":"1","event_id":"sell-1"},"rows":[{"lot_id":"buy-b","quantity":"1","basis":"12.40"}]}
+  ]
+}

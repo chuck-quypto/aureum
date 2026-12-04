@@ -1,0 +1,6 @@
+{
+  "identifier": "main",
+  "description": "The local main window: Aureum's own commands plus listening for the lock event.",
+  "windows": ["main"],
+  "permissions": ["core:event:allow-listen", "core:event:allow-unlisten"]
+}

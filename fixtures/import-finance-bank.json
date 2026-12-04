@@ -1,0 +1,26 @@
+{
+  "schema_version": 2,
+  "source_namespace": "chatgpt-finance",
+  "batch_id": "synthetic-finance-1",
+  "capabilities": {
+    "accounts": "supported", "balances": "unknown", "transactions": "supported",
+    "holdings": "unknown", "prices": "unknown", "investment_activity": "unknown",
+    "lots": "unknown", "pagination": "unknown", "revisions": "unknown",
+    "removals": "unknown", "freshness": "unknown"
+  },
+  "dataset": "transactions",
+  "accounts": [{"id":"synthetic-bank","name":"Synthetic checking","nature":"cash"}],
+  "requested": {"start":"2026-10-01","end":"2026-10-31"},
+  "observed": {"start":"2026-10-02","end":"2026-10-03"},
+  "collected_at": "2026-10-24T23:00:00Z",
+  "source_as_of": null,
+  "row_count": 2,
+  "page_count": 1,
+  "complete": true,
+  "terminal_cursor": null,
+  "limitations": "Owner-initiated single-bank, single terminal page in the native date/account filter scope. Exact numeric tokens checked against native signed USD labels. Revision 1 is an initial baseline only; later corrections, removals, pending replacement, source freshness and other datasets are unqualified. Completeness is the source cursor result at collection time, not future activity or complete household history.",
+  "rows": [
+    {"id":"native-a","account_id":"synthetic-bank","as_of":"2026-10-02","currency":"USD","amount":"9007199254740993.01","native_text":"Synthetic income","revision":1,"state":"posted"},
+    {"id":"native-b","account_id":"synthetic-bank","as_of":"2026-10-03","currency":"USD","amount":"-1.99","native_text":"Synthetic purchase","revision":1,"state":"pending"}
+  ]
+}

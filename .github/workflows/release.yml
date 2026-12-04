@@ -1,0 +1,235 @@
+name: Release
+run-name: Release · ${{ inputs.reviewed_sha }}
+
+# Builds the Windows installer and the signed, notarized macOS DMG for one reviewed
+# commit on main, attests them, and opens a draft GitHub Release. Publishing the
+# draft is a separate manual step.
+on:
+  workflow_dispatch:
+    inputs:
+      reviewed_sha:
+        description: Full SHA of the reviewed release commit on main
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+env:
+  CARGO_INCREMENTAL: '0'
+  REQUESTED_SHA: ${{ inputs.reviewed_sha }}
+
+jobs:
+  windows:
+    if: ${{ github.ref == 'refs/heads/main' && !github.event.repository.private }}
+    runs-on: windows-2022
+    timeout-minutes: 90
+    defaults:
+      run:
+        shell: bash
+    outputs:
+      version: ${{ steps.version.outputs.version }}
+      artifact-id: ${{ steps.upload.outputs.artifact-id }}
+    steps:
+      - name: Refuse anything but the reviewed commit
+        run: test "$REQUESTED_SHA" = "$GITHUB_SHA" || { echo "::error::main is at $GITHUB_SHA, not the reviewed $REQUESTED_SHA"; exit 1; }
+      - name: Keep source bytes as committed
+        run: git config --global core.autocrlf false
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '24.15.0'
+          cache: npm
+      - name: Check that the versions agree and the CHANGELOG section is dated
+        id: version
+        run: |
+          version="$(node -p "require('./package.json').version")"
+          test "$version" = "$(node -p "require('./src-tauri/tauri.conf.json').version")"
+          grep -q "^version = \"$version\"" Cargo.toml
+          node scripts/release-notes.mjs "$version" > /dev/null
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+      - name: Use Strawberry Perl for the vendored OpenSSL build
+        run: echo "PERL=C:\\Strawberry\\perl\\bin\\perl.exe" >> "$GITHUB_ENV"
+      - name: Install the Rust toolchain from rust-toolchain.toml
+        run: rustup show active-toolchain || rustup toolchain install
+      - run: npm ci
+      - name: Test with locked dependencies
+        run: |
+          npm test
+          cargo test --workspace --locked
+      - name: Build the Windows x64 installer
+        run: npm run tauri -- build --target x86_64-pc-windows-msvc --bundles nsis --ci -- --locked
+      - name: Stage the installer and notices
+        env:
+          VERSION: ${{ steps.version.outputs.version }}
+        run: |
+          mkdir -p dist
+          cp "target/x86_64-pc-windows-msvc/release/bundle/nsis/Aureum_${VERSION}_x64-setup.exe" dist/
+          node scripts/third-party-notices.mjs x86_64-pc-windows-msvc "dist/Aureum_${VERSION}_windows-THIRD-PARTY-NOTICES.txt"
+      - id: upload
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: release-windows-${{ github.run_id }}-${{ github.run_attempt }}
+          path: dist/
+          if-no-files-found: error
+          retention-days: 14
+
+  mac:
+    if: ${{ github.ref == 'refs/heads/main' && !github.event.repository.private }}
+    runs-on: macos-15
+    timeout-minutes: 120
+    # Apple signing secrets live only in this environment; it requires the owner's approval.
+    environment: release
+    env:
+      RUSTFLAGS: --remap-path-prefix=/Users/runner=/usr/src/build
+    outputs:
+      artifact-id: ${{ steps.upload.outputs.artifact-id }}
+    steps:
+      - name: Refuse anything but the reviewed commit
+        run: test "$REQUESTED_SHA" = "$GITHUB_SHA" || { echo "::error::main is at $GITHUB_SHA, not the reviewed $REQUESTED_SHA"; exit 1; }
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '24.15.0'
+          cache: npm
+      - name: Install the Rust toolchain from rust-toolchain.toml
+        run: |
+          rustup show active-toolchain || rustup toolchain install
+          rustup target add aarch64-apple-darwin
+      - run: npm ci
+      - name: Test with locked dependencies
+        run: |
+          npm test
+          cargo test --workspace --locked
+      - name: Write the App Store Connect API key outside the checkout
+        env:
+          APPLE_API_PRIVATE_KEY: ${{ secrets.APPLE_API_PRIVATE_KEY }}
+        run: |
+          umask 077
+          printf '%s\n' "$APPLE_API_PRIVATE_KEY" > "$RUNNER_TEMP/AuthKey.p8"
+          echo "APPLE_API_KEY_PATH=$RUNNER_TEMP/AuthKey.p8" >> "$GITHUB_ENV"
+      - name: Build, sign and notarize the Apple Silicon app and DMG
+        env:
+          APPLE_CERTIFICATE: ${{ secrets.APPLE_CERTIFICATE }}
+          APPLE_CERTIFICATE_PASSWORD: ${{ secrets.APPLE_CERTIFICATE_PASSWORD }}
+          APPLE_SIGNING_IDENTITY: ${{ secrets.APPLE_SIGNING_IDENTITY }}
+          APPLE_API_ISSUER: ${{ secrets.APPLE_API_ISSUER }}
+          APPLE_API_KEY: ${{ secrets.APPLE_API_KEY }}
+        run: npm run tauri -- build --target aarch64-apple-darwin --bundles app,dmg --ci -- --locked
+      - name: Notarize and staple the DMG itself
+        env:
+          APPLE_API_ISSUER: ${{ secrets.APPLE_API_ISSUER }}
+          APPLE_API_KEY: ${{ secrets.APPLE_API_KEY }}
+        run: |
+          version="$(node -p "require('./package.json').version")"
+          dmg="target/aarch64-apple-darwin/release/bundle/dmg/Aureum_${version}_aarch64.dmg"
+          xcrun notarytool submit "$dmg" --key "$APPLE_API_KEY_PATH" --key-id "$APPLE_API_KEY" --issuer "$APPLE_API_ISSUER" --wait --timeout 30m
+          # stapler fetches the ticket from Apple's CloudKit, which sometimes drops the connection.
+          for attempt in 1 2 3 4; do
+            xcrun stapler staple "$dmg" && break
+            [ "$attempt" -lt 4 ] || exit 1
+            sleep $((attempt * 15))
+          done
+          echo "DMG=$dmg" >> "$GITHUB_ENV"
+      - name: Remove the API key
+        if: always()
+        run: rm -f "$RUNNER_TEMP/AuthKey.p8"
+      - name: Check Gatekeeper accepts the app and DMG, then stage them with notices
+        run: |
+          version="$(node -p "require('./package.json').version")"
+          spctl --assess --type execute --verbose "target/aarch64-apple-darwin/release/bundle/macos/Aureum.app"
+          spctl --assess --type open --context context:primary-signature --verbose "$DMG"
+          xcrun stapler validate "$DMG"
+          mkdir -p dist
+          cp "$DMG" dist/
+          node scripts/third-party-notices.mjs aarch64-apple-darwin "dist/Aureum_${version}_macos-THIRD-PARTY-NOTICES.txt"
+      - id: upload
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: release-mac-${{ github.run_id }}-${{ github.run_attempt }}
+          path: dist/
+          if-no-files-found: error
+          retention-days: 14
+
+  attest:
+    needs: [windows, mac]
+    if: ${{ github.ref == 'refs/heads/main' && !github.event.repository.private }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    # The only job that can request an OIDC signing identity.
+    permissions:
+      contents: read
+      actions: read
+      id-token: write
+      attestations: write
+    outputs:
+      artifact-id: ${{ steps.upload.outputs.artifact-id }}
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          artifact-ids: ${{ needs.windows.outputs.artifact-id }},${{ needs.mac.outputs.artifact-id }}
+          path: release
+          merge-multiple: true
+      - name: Write checksums
+        run: cd release && sha256sum -- * > SHA256SUMS
+      - name: Create Sigstore-backed GitHub build provenance
+        id: attest
+        uses: actions/attest@1e69f48acb82d1966a394da916b4c1698aa569d6 # v4
+        with:
+          subject-path: release/*
+          push-to-registry: false
+      - name: Add the verification bundle
+        run: cp "${{ steps.attest.outputs.bundle-path }}" "release/Aureum_${{ needs.windows.outputs.version }}.sigstore.jsonl"
+      - id: upload
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: release-${{ github.run_id }}-${{ github.run_attempt }}
+          path: release/
+          if-no-files-found: error
+          retention-days: 14
+
+  draft:
+    needs: [windows, attest]
+    if: ${{ github.ref == 'refs/heads/main' && !github.event.repository.private }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    # The only job that can write to the repository; it creates a draft, never a published release.
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      VERSION: ${{ needs.windows.outputs.version }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          artifact-ids: ${{ needs.attest.outputs.artifact-id }}
+          path: release
+          merge-multiple: true
+      - name: Open the draft release
+        run: |
+          if gh api "repos/$GITHUB_REPOSITORY/git/ref/tags/v$VERSION" --silent 2>/dev/null; then
+            echo "::error::Tag v$VERSION already exists; never reuse a release version"
+            exit 1
+          fi
+          if gh release view "v$VERSION" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo "::error::A release for v$VERSION already exists"
+            exit 1
+          fi
+          node scripts/release-notes.mjs "$VERSION" > notes.md
+          prerelease=()
+          [[ "$VERSION" == *-rc.* ]] && prerelease=(--prerelease)
+          gh release create "v$VERSION" --repo "$GITHUB_REPOSITORY" --draft "${prerelease[@]}" --target "$GITHUB_SHA" --title "Aureum $VERSION" --notes-file notes.md release/*

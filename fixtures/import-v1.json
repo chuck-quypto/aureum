@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "source_namespace": "synthetic-manual",
+  "batch_id": "opening-20261024",
+  "capabilities": {
+    "accounts": "supported",
+    "balances": "supported",
+    "transactions": "unsupported",
+    "holdings": "unknown",
+    "prices": "unsupported",
+    "investment_activity": "unsupported",
+    "lots": "unknown",
+    "pagination": "supported",
+    "revisions": "unsupported",
+    "removals": "unsupported",
+    "freshness": "unknown"
+  },
+  "dataset": "balances",
+  "accounts": [{ "id": "cash-1", "name": "Synthetic imported cash", "nature": "cash" }],
+  "requested": { "start": "2026-10-01", "end": "2026-10-24" },
+  "observed": { "start": "2026-10-24", "end": "2026-10-24" },
+  "collected_at": "2026-10-24T22:00:00Z",
+  "source_as_of": null,
+  "row_count": 1,
+  "page_count": 1,
+  "complete": true,
+  "terminal_cursor": null,
+  "limitations": "Synthetic balances only; no transaction history or independently established freshness.",
+  "rows": [{ "id": "balance-1", "account_id": "cash-1", "as_of": "2026-10-24", "currency": "USD", "amount": "9007199254740993.01", "native_text": "synthetic opening observation" }]
+}

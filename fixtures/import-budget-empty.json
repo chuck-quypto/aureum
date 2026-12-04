@@ -1,0 +1,18 @@
+{
+  "schema_version":2,
+  "source_namespace":"synthetic-pagination",
+  "batch_id":"budget-empty-november-1",
+  "capabilities":{"accounts":"supported","balances":"unknown","transactions":"supported","holdings":"unknown","prices":"unknown","investment_activity":"unknown","lots":"unknown","pagination":"supported","revisions":"supported","removals":"unknown","freshness":"unknown"},
+  "dataset":"transactions",
+  "accounts":[{"id":"bank","name":"Synthetic checking","nature":"cash"},{"id":"card","name":"Synthetic card","nature":"credit"},{"id":"fund","name":"Synthetic fund","nature":"investment"}],
+  "requested":{"start":"2026-11-01","end":"2026-11-30"},
+  "observed":null,
+  "collected_at":"2026-12-01T12:00:00Z",
+  "source_as_of":null,
+  "row_count":0,
+  "page_count":1,
+  "complete":true,
+  "terminal_cursor":null,
+  "limitations":"Synthetic empty declared month for three known accounts. No live Finance or freshness qualification; missing collection evidence must not be inferred from zero rows.",
+  "rows":[]
+}
