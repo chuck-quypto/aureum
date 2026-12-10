@@ -202,7 +202,12 @@ function Backups() {
       <Panel title="Backups" actions={
         <button className={button} disabled={action.busy} onClick={async () => { await action.run(() => api.backupNow()); await backups.reload(); }}>Back up now</button>
       }>
-        <p className="mb-3 text-sm text-slate-400">A backup is taken each time you unlock; the last 10 are kept. Backups are encrypted like the main file and sit in the app's data folder, so copy that folder somewhere safe for an off-machine copy.</p>
+        <p className="mb-3 text-sm text-slate-400">
+          A backup is taken each time you unlock; the last 10 are kept. Backups stay encrypted with your passphrase in{" "}
+          <span className="font-mono text-slate-300">%APPDATA%\net.chuckdudley.aureum\aureum\backups</span> (Windows) or{" "}
+          <span className="font-mono text-slate-300">~/Library/Application Support/net.chuckdudley.aureum/aureum/backups</span> (macOS).
+          Copy that folder to an external drive periodically for an off-machine backup.
+        </p>
         <ErrorText>{action.error || backups.error}</ErrorText>
         <Loading when={backups.loading && !backups.data} />
         <ul className="text-sm">

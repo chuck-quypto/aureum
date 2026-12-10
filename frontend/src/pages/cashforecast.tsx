@@ -164,10 +164,10 @@ function MonthlyBills({ watch, navigate }: { watch: RecurringBillsWatch; navigat
               <tr><th scope="col">Bill</th><th scope="col" className="text-right">Last paid</th><th scope="col" className="text-right">Expected</th><th scope="col">Status</th></tr>
             </thead>
             <tbody>
-              {watch.bills.map(bill => {
+              {watch.bills.map((bill, i) => {
                 const status = billStatus[bill.status];
                 return (
-                  <tr key={bill.key}>
+                  <tr key={bill.key ?? `${bill.name}-${bill.account}-${i}`}>
                     <th scope="row" className="text-fg">{bill.name}<div className={muted}>{bill.category} · {bill.account}{bill.tracked && " · Tracked"}</div></th>
                     <td className="text-right">
                       <Money value={bill.last_amount} />

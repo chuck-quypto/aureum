@@ -113,11 +113,15 @@ type UnlockMode = "read-only" | "take-over";
 export function Unlock({ status, onUnlocked }: { status: SessionStatus; onUnlocked: (s: SessionStatus) => void }) {
   const [passphrase, setPassphrase] = useState("");
   const [confirm, setConfirm] = useState("");
+  const [showPassphrase, setShowPassphrase] = useState(false);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
   const [retry, setRetry] = useState<{ mode?: UnlockMode; opening: LegacyTrimOpening; cutoffs: LegacyTrimCutoff[] } | null>(null);
   const [firstRetained, setFirstRetained] = useState("");
   const creating = !status.exists;
+  const passphraseLength = [...passphrase].length;
+  const tooShort = creating && passphraseLength > 0 && passphraseLength < 12;
+  const mismatch = creating && confirm.length > 0 && passphrase !== confirm;
 
   const sharing = status.sharing;
   const [shown, setShown] = useState(status);
@@ -162,15 +166,26 @@ export function Unlock({ status, onUnlocked }: { status: SessionStatus; onUnlock
       </p>
       <form onSubmit={submit} className="mt-6 flex flex-col gap-3">
         <label className="flex flex-col gap-1">
-          <span className="text-sm text-slate-300">Passphrase</span>
-          <input className={input} type="password" autoFocus autoComplete="off" value={passphrase}
+          <span className="flex items-center justify-between text-sm text-slate-300">
+            <span>Passphrase</span>
+            <button type="button" className="text-xs text-accent-text underline" onClick={() => setShowPassphrase(v => !v)}>
+              {showPassphrase ? "Hide" : "Show"}
+            </button>
+          </span>
+          <input className={input} type={showPassphrase ? "text" : "password"} autoFocus autoComplete="off" value={passphrase}
             onChange={e => setPassphrase(e.target.value)} />
+          {creating && (
+            <span className={`text-xs ${passphraseLength >= 12 ? "text-emerald-300" : tooShort ? "text-amber-300" : "text-slate-400"}`}>
+              {passphraseLength >= 12 ? `${passphraseLength} characters — good length.` : `${passphraseLength} / 12 characters minimum`}
+            </span>
+          )}
         </label>
         {creating && (
           <label className="flex flex-col gap-1">
             <span className="text-sm text-slate-300">Repeat passphrase</span>
-            <input className={input} type="password" autoComplete="off" value={confirm}
+            <input className={input} type={showPassphrase ? "text" : "password"} autoComplete="off" value={confirm}
               onChange={e => setConfirm(e.target.value)} />
+            {mismatch && <span className="text-xs text-amber-300">Passphrases do not match yet.</span>}
           </label>
         )}
         {!creating && retry && (

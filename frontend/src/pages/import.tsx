@@ -12,13 +12,13 @@ import { trimHistorySelection, type TrimSelection } from "../trim-history";
 type Source = ImportRequest["kind"];
 
 const SOURCES: [Source, string, string][] = [
-  ["finance_conversations", "ChatGPT Finance conversations",
-    "Pick conversations.json from your ChatGPT data export (or saved conversations). Only conversations with Finances results are kept; every result in them is read, across all accounts and pages, and overlaps are removed."],
-  ["finance_transactions", "One Finance response",
-    "A single list_transactions response copied from Finance. Add the profile response too if you have it, so accounts get their real names."],
-  ["csv", "Bank CSV download", "One account per file. Map the columns once and save the mapping for next time."],
-  ["ofx", "OFX or QFX download", "Bank and brokerage downloads in Quicken/Money format: transactions, balances and holdings."],
+  ["ofx", "OFX or QFX download", "Best for most banks, credit cards and brokerages (often labeled Quicken or Money): brings in transactions, balances and holdings."],
+  ["csv", "Bank CSV download", "Works for any bank. One account per file—map the columns once and save the mapping for next time."],
   ["aureum", "Aureum JSON", "A batch already in Aureum's normalized format."],
+  ["finance_conversations", "ChatGPT Finance conversations (optional)",
+    "Pick conversations.json from a ChatGPT data export (or saved conversations). Only conversations with Finances results are kept; overlaps are removed."],
+  ["finance_transactions", "One Finance response (optional)",
+    "A single list_transactions response copied from Finance. Add the profile response too if you have it, so accounts get their real names."],
 ];
 
 function Summary({ summary, preview }: { summary: ImportSummary; preview?: ImportPreview }) {

@@ -4,7 +4,7 @@ import { act, useState } from "react";
 import { createRoot, type Root } from "react-dom/client";
 import { afterEach, beforeEach, expect, test, vi } from "vitest";
 import { ALL_ON } from "../src/features";
-import { ExploreDemo, FirstRun, Navigation, type PageKey } from "../src/main";
+import { ExploreDemo, FirstRun, Navigation, Unlock, type PageKey } from "../src/main";
 
 let container: HTMLDivElement;
 let root: Root;
@@ -142,4 +142,26 @@ test("the welcome screen opens the demo household", async () => {
   await act(async () => root.render(<ExploreDemo onOpened={onOpened} />));
   await click(button("Explore the demo household"));
   expect(onOpened).toHaveBeenCalledExactlyOnceWith(opened);
+});
+
+test("creating a vault shows passphrase length, match feedback, and a show/hide toggle", async () => {
+  const status = {
+    exists: false, unlocked: false, reason: "startup", idle_seconds: 1200, demo: false,
+    sharing: { folder: null, computer: "test-pc", name: "Owner", mode: "local" as const, holder: null, holder_stale: false, last_saved: null, saving: false, stop_pending: false, notice: null, update: null, reachable: null, read_only_from: null },
+  };
+  await act(async () => root.render(<Unlock status={status} onUnlocked={() => {}} />));
+  const inputs = () => [...container.querySelectorAll<HTMLInputElement>("form input")];
+  expect(inputs()[0].type).toBe("password");
+  expect(container.textContent).toContain("0 / 12 characters minimum");
+  enter(inputs()[0], "short");
+  expect(container.textContent).toContain("5 / 12 characters minimum");
+  enter(inputs()[0], "correct horse battery");
+  expect(container.textContent).toContain("good length");
+  enter(inputs()[1], "different");
+  expect(container.textContent).toContain("Passphrases do not match yet.");
+  await click(button("Show"));
+  expect(inputs()[0].type).toBe("text");
+  expect(inputs()[1].type).toBe("text");
+  await click(button("Hide"));
+  expect(inputs()[0].type).toBe("password");
 });

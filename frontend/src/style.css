@@ -39,7 +39,8 @@
 /* Base styles sit in Tailwind's base layer so utilities such as
    text-right on a heading win over them. */
 @layer base {
-  body { margin: 0; min-width: 320px; }
+  body { margin: 0; min-width: 320px; background-image: var(--cnd-ambient); background-attachment: fixed; }
+  h1, h2, h3 { font-family: var(--cnd-font-display); letter-spacing: var(--cnd-tracking-tight); }
   table { border-collapse: collapse; }
   th { font-weight: 500; color: var(--cnd-fg-muted); text-align: left; vertical-align: bottom; }
   td, th { padding: .4rem .75rem; border-bottom: 1px solid var(--cnd-line); }

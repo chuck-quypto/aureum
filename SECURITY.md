@@ -24,8 +24,8 @@ a single-maintainer project.
 ## Security boundaries
 
 Aureum is a single-user desktop app. It keeps everything in one SQLCipher vault in
-the operating system's app data folder (`%APPDATA%\com.chuckquypto.aureum\aureum` on
-Windows, `~/Library/Application Support/com.chuckquypto.aureum/aureum` on macOS). The
+the operating system's app data folder (`%APPDATA%\net.chuckdudley.aureum\aureum` on
+Windows, `~/Library/Application Support/net.chuckdudley.aureum/aureum` on macOS). The
 vault key is derived with Argon2id from a passphrase of at least 12 characters, asked
 once when the vault opens. The vault locks after 20 idle minutes by default. Backups are
 encrypted copies of the vault file.

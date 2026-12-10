@@ -14,7 +14,7 @@ type ImportFeedback = { preview: { request: ImportRequest; result: ImportPreview
 type ImportForm = ImportInputs & ImportFeedback;
 
 export const initialImport: ImportForm = {
-  source: "finance_conversations", files: { contents: [] }, profile: { contents: [] },
+  source: "ofx", files: { contents: [] }, profile: { contents: [] },
   mapping: {
     skip_lines: 0, date_column: "Date", date_format: "mdy",
     amount: { kind: "signed", column: "Amount", negate: false }, description_column: "Description", id_column: null,

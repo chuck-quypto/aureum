@@ -43,7 +43,9 @@ These are switched off by default under **Settings > Features**, or need setting
 
 ## Documentation
 
-- [Getting started](docs/getting-started.md): creating a vault and loading your accounts
+- [Getting started](docs/getting-started.md): your first evening — creating a vault, loading accounts and making a backup
+- [User guide](docs/user-guide.md): plain-English walkthrough of every page and workflow
+- [Reference](docs/reference.md): exact details on storage, security, import formats, categorization, tax/retirement models and troubleshooting
 - [Product brief](docs/product.md): what the app is for, and what it isn't
 - [Architecture](docs/architecture.md) and [decisions](docs/adr/)
 - [Development](docs/development.md): building and testing from source

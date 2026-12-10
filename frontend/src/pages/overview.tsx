@@ -74,12 +74,17 @@ export function Overview({ navigate }: { navigate: (page: PageKey) => void }) {
   const forecastLink = <button type="button" className={quiet} onClick={() => navigate("cashforecast")}>Cash forecast</button>;
   if (data.accounts.length === 0) {
     return (
-      <Page title="Welcome" actions={forecastLink}>
-        <Panel>
-          <p>Your vault is empty. Start by importing your ChatGPT Finance conversations or a bank download, or add an account by hand.</p>
-          <div className="mt-4 flex gap-2">
+      <Page title="Welcome">
+        <Panel title="Get started in three steps">
+          <p className="text-sm text-slate-300">Your vault is ready. Bring in your accounts to see net worth, spending, budgets and plans in one place.</p>
+          <ol className="mt-4 list-decimal space-y-2 pl-5 text-sm text-slate-300">
+            <li><strong className="text-fg">Import your bank data:</strong> connect SimpleFIN for automatic daily updates, or upload an OFX/QFX or CSV download from your bank.</li>
+            <li><strong className="text-fg">Add manual accounts:</strong> add anything without a download (such as a 401(k), HSA, home or loan) and enter its latest balance.</li>
+            <li><strong className="text-fg">Tidy up categories:</strong> open Review to categorize your main merchants and add a few rules.</li>
+          </ol>
+          <div className="mt-5 flex flex-wrap gap-2">
             <button className={button} onClick={() => navigate("import")}>Import data</button>
-            <button className={button} onClick={() => navigate("accounts")}>Add an account</button>
+            <button className={quiet} onClick={() => navigate("accounts")}>Add an account</button>
           </div>
         </Panel>
       </Page>
