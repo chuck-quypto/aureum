@@ -8,7 +8,7 @@ license.workspace = true
 [dependencies]
 aureum-core = { path = "../aureum-core" }
 argon2 = { version = "=0.6.0", default-features = false, features = ["alloc", "zeroize"] }
-getrandom = "=0.4.3"
+getrandom = "=0.4.4"
 rusqlite = { version = "=0.43.0", default-features = false, features = ["bundled-sqlcipher-vendored-openssl"] }
 serde.workspace = true
 serde_json.workspace = true
